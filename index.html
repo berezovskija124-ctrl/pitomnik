@@ -6,6 +6,7 @@
 <title>Балтийский сад — питомник растений в Калининграде</title>
 <meta name="description" content="Саженцы хвойных, плодовых, ягодных и декоративных растений в контейнерах. Заказ на сайте, самовывоз из питомника и доставка по Калининграду и области.">
 <meta name="theme-color" content="#e8eee9">
+<meta name="color-scheme" content="light only">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312352b'/%3E%3Cpath d='M32 52V30' stroke='%23cdee5c' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 34C20 34 15 25 15 16c11 0 17 7 17 18zM32 30c0-10 6-17 17-17 0 10-6 17-17 17z' fill='%23cdee5c'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5/700.css">
@@ -13,7 +14,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/600.css">
 <style>
-:root{--bg:#e8eee9;--bg2:#dde6e0;--paper:#fbfcf8;--ink:#12352b;--ink2:#4d665b;--ink3:#7d9188;--line:#cdd9d1;--shoot:#cdee5c;--shoot2:#b9de3e;--err:#b3261e;--ok:#2e6a4e;
+:root{color-scheme:light only;--bg:#e8eee9;--bg2:#dde6e0;--paper:#fbfcf8;--ink:#12352b;--ink2:#4d665b;--ink3:#7d9188;--line:#cdd9d1;--shoot:#cdee5c;--shoot2:#b9de3e;--err:#b3261e;--ok:#2e6a4e;
  --fd:'Unbounded',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fb:'Golos Text',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
  --pad:clamp(16px,4vw,48px);--max:1320px;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
@@ -304,8 +305,12 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 .ed-prev .card{pointer-events:none}
 .ed-prev p{font-size:13px;color:var(--ink3);margin:10px 0 0;text-align:center}
 .vrow{display:grid;grid-template-columns:minmax(0,1fr) 140px 44px;gap:8px;margin-bottom:8px}
-.vrow input{min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:15px;width:100%}
+.vrow input{min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:15px;width:100%;background:#fff;color:var(--ink);outline:none}
+.vrow input:focus{border-color:var(--ink)}
+.vrow input::placeholder,.fld input::placeholder,.fld textarea::placeholder{color:#8fa198;opacity:1}
 .vrow button{border:0;background:var(--bg);border-radius:12px;cursor:pointer;font-size:20px}
+.vhead{margin-bottom:2px}
+.vhead span{font-size:14px;font-weight:600;color:var(--ink2);padding-left:2px}
 .photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
 .photo{position:relative;border-radius:14px;overflow:hidden;background:#eef3ef;aspect-ratio:1/1}
 .photo img{width:100%;height:100%;object-fit:cover}
@@ -325,7 +330,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 .savebar .msg.ok{color:var(--ok)}
 .crow{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:10px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:8px 10px;margin-top:8px}
 .crow input[type=color]{width:40px;height:40px;border:0;padding:0;background:none;cursor:pointer}
-.crow input[type=text]{min-height:42px;border:1.5px solid transparent;border-radius:10px;padding:8px 10px;font-size:15px;font-weight:600;background:transparent}
+.crow input[type=text]{min-height:42px;border:1.5px solid transparent;border-radius:10px;padding:8px 10px;font-size:15px;font-weight:600;background:#fff;color:var(--ink);width:100%}
 .crow input[type=text]:focus{border-color:var(--line);background:#fff;outline:none}
 .crow .mini{display:flex;gap:4px}
 .crow .mini button{width:38px;height:38px;border-radius:10px;border:0;background:var(--bg);cursor:pointer}
@@ -630,7 +635,8 @@ const ic=id=>`<svg class="i" aria-hidden="true"><use href="#${id}"/></svg>`;
 const mem={};
 const store={get(k,d){try{const v=localStorage.getItem(k);if(v!=null)return JSON.parse(v)}catch(e){}return k in mem?mem[k]:d},
  set(k,v){mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
-const PREVIEW=location.protocol==='file:'||/claude|localhost|127\.0\.0\.1/i.test(location.hostname);
+const GHP=/\.github\.io$/i.test(location.hostname);
+const PREVIEW=GHP||location.protocol==='file:'||/claude|localhost|127\.0\.0\.1/i.test(location.hostname);
 const S={mode:'',settings:{},cats:[],products:[],me:null,testAdmin:false,cart:[],step:'list',f:{cat:0,light:new Set(),stock:false,hit:false,q:'',sort:'pop'}};
 const byId=id=>S.products.find(p=>p.id===id);
 const catOf=p=>S.cats.find(c=>c.id===p.category_id)||{name:'Без категории',color:'#7d9188'};
@@ -747,7 +753,8 @@ async function boot(){
  notice();applySettings();renderRail();renderGrid();updateCartBadge();updateAccUI();Sapling.start();route();
 }
 function notice(){const n=$('#notice');
- if(S.mode==='demo'&&!store.get('kp_demo_hide',false))n.innerHTML=`<div class="notice">Демо-просмотр: аккаунты, заказы и правки хранятся только в этом браузере. На хостинге сайт работает с базой данных. <button type="button" id="hideNotice">Понятно</button></div>`;
+ if(S.mode==='demo'&&GHP)n.innerHTML=`<div class="notice">Тестовый режим: GitHub Pages не запускает серверную часть сайта, поэтому аккаунты, заказы и правки сохраняются только в этом браузере и в питомник не отправляются. Настоящие заказы заработают на хостинге с PHP и базой данных.</div>`;
+ else if(S.mode==='demo'&&!store.get('kp_demo_hide',false))n.innerHTML=`<div class="notice">Демо-просмотр: аккаунты, заказы и правки хранятся только в этом браузере. На хостинге сайт работает с базой данных. <button type="button" id="hideNotice">Понятно</button></div>`;
  else if(S.mode==='down')n.innerHTML=`<div class="notice err">Заказ через сайт временно недоступен — позвоните нам${S.settings.phone?': '+esc(S.settings.phone):''}. <small>(${esc(S.downMsg)})</small></div>`;
  else n.innerHTML='';
  const b=$('#hideNotice');if(b)b.onclick=()=>{store.set('kp_demo_hide',true);n.innerHTML=''}}
@@ -902,7 +909,7 @@ function openCart(step){S.step=step||(S.step==='done'?'list':S.step);renderCart(
 function renderCart(){const el=$('#cart'),L=lines(),total=L.reduce((s,l)=>s+(l.ok?l.price*l.qty:0),0),bad=L.some(l=>!l.ok);
  if(S.step==='done'){const o=S.lastOrder||{};el.innerHTML=`<div class="dh"><h2 id="cartH">Заказ оформлен</h2><button class="x" type="button" aria-label="Закрыть">${ic('i-x')}</button></div>
 <div class="db"><div class="done"><div class="ok">${ic('i-check')}</div><h3>Заказ № ${esc(o.id)} принят</h3><p class="muted">Мы позвоним по номеру ${esc(o.phone||'')}, чтобы подтвердить наличие и время${o.delivery==='delivery'?' доставки':' самовывоза'}.</p>
-<p class="muted">Сумма: <b>${rub(o.total)}</b></p>${S.me?'<a class="btn" href="#/account" data-close>Мои заказы</a>':''}</div></div>
+<p class="muted">Сумма: <b>${rub(o.total)}</b></p>${S.mode==='demo'?'<p class="ferr">Это тестовый заказ: он сохранён только в этом браузере и в питомник не отправлен.</p>':''}${S.me?'<a class="btn" href="#/account" data-close>Мои заказы</a>':''}</div></div>
 <div class="df"><button class="btn dark" type="button" data-close>Продолжить покупки</button></div>`}
  else if(S.step==='form'&&L.length){const c=store.get('kp_contact',{}),me=S.me||{},d=c.delivery||'pickup';
   el.innerHTML=`<div class="dh"><h2 id="cartH">Оформление заказа</h2><button class="x" type="button" aria-label="Закрыть">${ic('i-x')}</button></div>
@@ -1064,7 +1071,7 @@ async function admEditor(id){if(!A.products)await loadAdm();else if(!A.cats)awai
 <div class="savebar"><span class="msg" id="edMsg"></span>${E.id?'<button class="btn danger" type="button" id="edDel">Удалить</button>':''}<button class="btn dark" type="submit" id="edSave">Сохранить</button></div>
 </form><aside class="ed-prev" aria-label="Как увидят покупатели"><div id="edPrev"></div><p>Так растение увидят покупатели</p></aside></div>`;
  const f=$('#edF');
- const drawVars=()=>{$('#vars').innerHTML=E.variants.map((v,i)=>`<div class="vrow"><input data-vl="${i}" value="${esc(v.label)}" placeholder="C3, 60–80 см" aria-label="Размер ${i+1}"><input data-vp="${i}" type="number" min="0" inputmode="numeric" value="${esc(v.price)}" placeholder="Цена, ₽" aria-label="Цена размера ${i+1}"><button type="button" data-vx="${i}" aria-label="Убрать размер ${i+1}"${E.variants.length<2?' disabled':''}>×</button></div>`).join('')};
+ const drawVars=()=>{$('#vars').innerHTML='<div class="vrow vhead" aria-hidden="true"><span>Размер</span><span>Цена, ₽</span><span></span></div>'+E.variants.map((v,i)=>`<div class="vrow"><input data-vl="${i}" value="${esc(v.label)}" placeholder="C3, 60–80 см" aria-label="Размер ${i+1}"><input data-vp="${i}" type="number" min="0" inputmode="numeric" value="${esc(v.price)}" placeholder="Цена, ₽" aria-label="Цена размера ${i+1}"><button type="button" data-vx="${i}" aria-label="Убрать размер ${i+1}"${E.variants.length<2?' disabled':''}>×</button></div>`).join('')};
  const drawPhotos=()=>{$('#photos').innerHTML=E.images.map((u,i)=>`<div class="photo"><img src="${esc(u)}" alt="Фото ${i+1}">${i?'':'<span class="cover">Главное</span>'}<div class="pb">
 <button type="button" data-pm="${i}" data-d="-1" aria-label="Сдвинуть раньше"${i?'':' disabled'}>‹</button><button type="button" data-px="${i}" aria-label="Удалить фото">×</button><button type="button" data-pm="${i}" data-d="1" aria-label="Сдвинуть позже"${i<E.images.length-1?'':' disabled'}>›</button></div></div>`).join('')+
   (E.images.length<12?`<label class="upl"><svg class="i" style="width:30px;height:30px"><use href="#i-leaf"/></svg><span id="uplT">Загрузить фото</span><input type="file" accept="image/*" multiple id="uplI"></label>`:'');
