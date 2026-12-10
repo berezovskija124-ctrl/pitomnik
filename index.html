@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Балтийский сад — питомник растений в Калининграде</title>
+<meta name="description" content="Саженцы хвойных, плодовых, ягодных и декоративных растений в контейнерах. Заказ на сайте, самовывоз из питомника и доставка по Калининграду и области.">
+<meta name="theme-color" content="#e8eee9">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2312352b'/%3E%3Cpath d='M32 52V30' stroke='%23cdee5c' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 34C20 34 15 25 15 16c11 0 17 7 17 18zM32 30c0-10 6-17 17-17 0 10-6 17-17 17z' fill='%23cdee5c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/600.css">
+<style>
+:root{--bg:#e8eee9;--bg2:#dde6e0;--paper:#fbfcf8;--ink:#12352b;--ink2:#4d665b;--ink3:#7d9188;--line:#cdd9d1;--shoot:#cdee5c;--shoot2:#b9de3e;--err:#b3261e;--ok:#2e6a4e;
+ --fd:'Unbounded',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--fb:'Golos Text',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+ --pad:clamp(16px,4vw,48px);--max:1320px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--fb);overflow-x:clip}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #2f7aa6;outline-offset:2px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--fd);font-weight:500;line-height:1.12;margin:0;letter-spacing:-.01em}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- кнопки и поля ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;transition:background .15s,transform .15s,box-shadow .15s;white-space:nowrap}
+.btn:hover{background:rgba(18,53,43,.06)}
+.btn:active{transform:scale(.97)}
+.btn.pri{background:var(--shoot);border-color:var(--shoot);color:var(--ink)}
+.btn.pri:hover{background:var(--shoot2);border-color:var(--shoot2)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.dark:hover{background:#1d4a3d}
+.btn.sm{min-height:38px;padding:0 15px;font-size:14px}
+.btn.ghost{border-color:transparent}
+.btn.danger{border-color:var(--err);color:var(--err)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.fld{display:grid;gap:6px}
+.fld>span{font-size:14px;font-weight:600;color:var(--ink2)}
+.fld input,.fld select,.fld textarea{width:100%;min-height:48px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-size:16px;outline:none;transition:border-color .15s}
+.fld textarea{min-height:110px;resize:vertical;line-height:1.5}
+.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--ink)}
+.fld.bad input,.fld.bad textarea{border-color:var(--err)}
+.fld small{font-size:13px;color:var(--ink3)}
+.fld input[type=checkbox],.fld input[type=radio]{width:1px;height:1px;min-height:0;padding:0}
+.adm>*,.ed>*{min-width:0}
+.ferr{color:var(--err);font-size:14px;font-weight:600;margin:0;min-height:0}
+.ferr:empty{display:none}
+.chk{display:flex;gap:10px;align-items:center;font-size:15px;cursor:pointer;min-height:40px}
+.chk input{width:20px;height:20px;accent-color:var(--ink);flex:none}
+
+/* ---------- шапка ---------- */
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-bottom-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand .mk{width:38px;height:38px;border-radius:11px;background:var(--ink);display:grid;place-items:center;flex:none}
+.brand b{font-family:var(--fd);font-weight:500;font-size:17px;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand small{display:block;font:400 12.5px var(--fb);color:var(--ink2);white-space:nowrap}
+.nav{display:flex;gap:4px;margin-left:16px}
+.nav a{padding:9px 14px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
+.nav a:hover{background:rgba(18,53,43,.06)}
+.acts{margin-left:auto;display:flex;gap:8px;align-items:center}
+.ib{position:relative;display:inline-flex;align-items:center;gap:8px;height:44px;min-width:44px;padding:0 12px;border-radius:999px;border:0;background:transparent;cursor:pointer;font-weight:500;font-size:15px;justify-content:center}
+.ib:hover{background:rgba(18,53,43,.07)}
+.ib .lbl{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.badge{position:absolute;top:3px;right:2px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--ink);color:#fff;font-size:12px;font-weight:600;display:grid;place-items:center;line-height:1}
+.badge[hidden]{display:none}
+.badge.pop{animation:pop .5s var(--ease)}
+@keyframes pop{0%{transform:scale(1)}35%{transform:scale(1.45)}100%{transform:scale(1)}}
+#cartTop{background:var(--ink);color:#fff;padding:0 16px 0 14px}
+#cartTop:hover{background:#1d4a3d}
+#cartTop .badge{background:var(--shoot);color:var(--ink);position:static;margin-left:2px}
+.notice{background:#fff7d6;color:#5b4a00;font-size:14px;text-align:center;padding:8px var(--pad)}
+.notice.err{background:#fde7e5;color:#7a1712}
+.notice button{background:none;border:0;text-decoration:underline;cursor:pointer;font-weight:600;padding:0 4px}
+
+/* ---------- первый экран ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(16px,3vw,48px);align-items:end;min-height:min(78vh,720px);padding-top:clamp(20px,4vw,56px)}
+.hero h1{font-size:clamp(30px,4.3vw,60px);font-weight:500;letter-spacing:-.025em;text-wrap:balance}
+.hero p{font-size:clamp(17px,1.5vw,19px);color:var(--ink2);max-width:46ch;margin:22px 0 30px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero-copy{padding-bottom:clamp(24px,6vw,84px)}
+.instock{margin-top:28px;display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink2)}
+.instock i{width:10px;height:10px;border-radius:50%;background:#45b058;box-shadow:0 0 0 5px rgba(69,176,88,.18)}
+.hero-art{position:relative;height:min(70vh,640px);min-height:380px}
+#sapling{position:absolute;inset:0;width:100%;height:100%}
+.stake{position:absolute;left:8%;bottom:9%;width:132px;padding:12px 12px 30px;background:var(--paper);color:var(--ink);transform:rotate(-7deg);transform-origin:50% 100%;clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),50% 100%,0 calc(100% - 22px));filter:drop-shadow(0 8px 14px rgba(18,53,43,.18))}
+.stake::before{content:"";display:block;height:6px;margin:-12px -12px 10px;background:#45b058}
+.stake b{display:block;font:500 13px/1.25 var(--fd)}
+.stake span{display:block;font-size:12px;color:var(--ink2);margin-top:4px;line-height:1.35}
+
+/* ---------- каталог ---------- */
+.sec{padding-top:clamp(48px,7vw,96px)}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.sec-h h2{font-size:clamp(28px,3.4vw,44px)}
+.search{position:relative;flex:1;max-width:420px;min-width:240px}
+.search input{width:100%;height:50px;padding:0 16px 0 46px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);font-size:16px;outline:none}
+.search input:focus{border-color:var(--ink)}
+.search svg{position:absolute;left:15px;top:14px;color:var(--ink2)}
+.rail{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px var(--pad);margin:0 calc(var(--pad)*-1);scroll-snap-type:x proximity}
+.rail::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-weight:500;font-size:15px;white-space:nowrap;scroll-snap-align:start;transition:background .15s,border-color .15s,color .15s}
+.chip:hover{border-color:var(--ink3)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip .dot{width:11px;height:11px;border-radius:3px;background:var(--cc,#999)}
+.chip .n{font-size:13px;color:var(--ink3)}
+.chip[aria-pressed="true"] .n{color:rgba(255,255,255,.7)}
+.filters{display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:12px var(--pad) 4px;margin:0 calc(var(--pad)*-1)}
+.filters::-webkit-scrollbar{display:none}
+.filters .chip{height:38px;font-size:14px;padding:0 13px}
+.filters .sep{width:1px;height:24px;background:var(--line);flex:none;margin:0 4px}
+.sort{flex:none;margin-left:auto;height:38px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);padding:0 34px 0 14px;font-size:14px;font-weight:500;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2312352b' stroke-width='1.8' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;cursor:pointer}
+.count{font-size:14px;color:var(--ink2);margin:14px 0 0}
+
+/* карточка — садовая табличка-колышек */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:26px 20px;margin-top:22px}
+.card{position:relative;filter:drop-shadow(0 1px 0 rgba(18,53,43,.06)) drop-shadow(0 10px 18px rgba(18,53,43,.07));transition:transform .25s var(--ease),filter .25s}
+.card:hover{transform:translateY(-4px);filter:drop-shadow(0 1px 0 rgba(18,53,43,.06)) drop-shadow(0 18px 26px rgba(18,53,43,.12))}
+.card-in{background:var(--paper);clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),50% 100%,0 calc(100% - 26px));padding-bottom:30px;height:100%;display:flex;flex-direction:column;border-top:7px solid var(--cc,#2e6a4e)}
+.card .ph{display:block;aspect-ratio:1/1;background:color-mix(in srgb,var(--cc,#2e6a4e) 9%,#f3f7f1);position:relative;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.card .ph img.art{object-fit:contain;padding:6%}
+.card:hover .ph img{transform:scale(1.04)}
+.flag{position:absolute;left:10px;top:10px;font-size:12.5px;font-weight:600;background:var(--paper);border-radius:999px;padding:4px 10px;color:var(--ink)}
+.flag.out{background:var(--ink);color:#fff}
+.flag.sale{background:#fde3d9;color:#8a2c0e}
+.cb{padding:14px 16px 0;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{font:600 16.5px/1.3 var(--fb);letter-spacing:0}
+.cb h3 a{text-decoration:none}
+.cb h3 a::after{content:"";position:absolute;inset:0;z-index:0}
+.lat{font-size:13.5px;color:var(--ink3);font-style:italic;margin:0;line-height:1.35}
+.tags{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--ink2);margin:2px 0 0;padding:0;list-style:none}
+.tags li{display:inline-flex;align-items:center;gap:4px}
+.tags svg.i{width:17px;height:17px}
+.buy{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;position:relative;z-index:1}
+.pr{font-weight:600;font-size:17px;white-space:nowrap}
+.pr small{font-weight:400;color:var(--ink2);font-size:14px}
+.pr s{font-weight:400;color:var(--ink3);font-size:14px;margin-left:6px}
+.add{height:42px;min-width:42px;padding:0 14px;border-radius:999px;border:0;background:var(--shoot);font-weight:600;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background .15s,transform .15s}
+.add:hover{background:var(--shoot2)}
+.add:active{transform:scale(.94)}
+.add.done{background:var(--ink);color:#fff}
+.add:disabled{background:var(--bg2);color:var(--ink3);cursor:not-allowed}
+.empty{text-align:center;padding:60px 20px;color:var(--ink2)}
+.empty b{display:block;font:500 20px var(--fd);color:var(--ink);margin-bottom:8px}
+
+/* ---------- как заказать, доставка, контакты ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,28px);counter-reset:s;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;padding:26px 24px 28px;background:var(--paper);border-radius:22px;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--shoot);font:600 18px var(--fd);margin-bottom:18px}
+.steps b{display:block;font:500 19px/1.3 var(--fd);margin-bottom:8px}
+.steps p{margin:0;color:var(--ink2)}
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,28px)}
+.way{border-radius:22px;padding:clamp(22px,3vw,36px);background:var(--paper)}
+.way.dark{background:var(--ink);color:#e7efe9}
+.way.dark .muted{color:#a9c0b6}
+.way h3{font-size:clamp(21px,2vw,26px);margin-bottom:12px}
+.way p{margin:0 0 14px}
+.muted{color:var(--ink2)}
+.cline{display:flex;gap:12px;align-items:flex-start;margin:12px 0 0;font-size:16px}
+.cline a{text-decoration:none;font-weight:600}
+.cline a:hover{text-decoration:underline}
+.way .btn{margin-top:14px}
+.way.dark .btn{border-color:#e7efe9;color:#e7efe9}
+footer{margin-top:clamp(56px,8vw,110px);padding:32px 0 calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+
+/* ---------- оверлеи ---------- */
+.scrim{position:fixed;inset:0;background:rgba(10,30,24,.42);z-index:60;opacity:0;transition:opacity .25s}
+.scrim.on{opacity:1}
+.panel{position:fixed;z-index:61;background:var(--paper);box-shadow:0 30px 80px rgba(10,30,24,.3);display:flex;flex-direction:column;overflow:hidden}
+.panel[hidden],.scrim[hidden]{display:none}
+.x{position:absolute;right:12px;top:12px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);cursor:pointer;display:grid;place-items:center}
+.x:hover{background:#fff}
+/* карточка растения */
+#sheet{left:50%;top:50%;width:min(1040px,calc(100vw - 48px));max-height:calc(100vh - 48px);border-radius:26px;transform:translate(-50%,-48%) scale(.98);opacity:0;transition:transform .3s var(--ease),opacity .25s}
+#sheet.on{transform:translate(-50%,-50%);opacity:1}
+.pv{display:grid;grid-template-columns:1fr 1fr;min-height:0;overflow:auto}
+.gal{position:relative;background:color-mix(in srgb,var(--cc,#2e6a4e) 9%,#f3f7f1);border-top:8px solid var(--cc,#2e6a4e)}
+.gal-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:100%;min-height:360px}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-track img{flex:none;width:100%;height:100%;max-height:640px;object-fit:cover;scroll-snap-align:center;aspect-ratio:1/1}
+.gal-track img.art{object-fit:contain;padding:8%}
+.dots{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;gap:7px}
+.dots i{width:8px;height:8px;border-radius:50%;background:rgba(18,53,43,.25)}
+.dots i.on{background:var(--ink)}
+.pi{padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:14px}
+.catname{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink2)}
+.catname i{width:11px;height:11px;border-radius:3px;background:var(--cc)}
+.pi h2{font-size:clamp(24px,2.4vw,32px)}
+.pi .lat{font-size:16px;margin-top:-6px}
+.vars{display:grid;gap:8px;margin:4px 0 0;padding:0;border:0}
+.vars legend{font-size:14px;font-weight:600;color:var(--ink2);margin-bottom:8px;padding:0}
+.var{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 16px;border:1.5px solid var(--line);border-radius:14px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s}
+.var:has(input:checked){border-color:var(--ink);background:color-mix(in srgb,var(--shoot) 22%,#fff)}
+.var input{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px}
+.var b{font-weight:600}
+.var:has(input:focus-visible){outline:3px solid #2f7aa6;outline-offset:2px}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;height:52px;background:#fff}
+.qty button{width:48px;height:48px;border:0;background:none;cursor:pointer;font-size:22px;border-radius:50%}
+.qty button:hover{background:rgba(18,53,43,.06)}
+.qty output{min-width:34px;text-align:center;font-weight:600;font-size:17px}
+.buyrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.buyrow .btn{flex:1;min-height:52px;min-width:190px}
+.bigpr{font:600 26px var(--fb)}
+.bigpr s{font-size:17px;font-weight:400;color:var(--ink3);margin-left:8px}
+.specs{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:8px 0 0;font-size:15px}
+.specs dt{display:flex;align-items:center;gap:8px;color:var(--ink2)}
+.specs dd{margin:0;font-weight:500}
+.desc{margin:0;color:var(--ink);line-height:1.65;white-space:pre-line}
+.edit-link{align-self:flex-start}
+/* корзина */
+#cart{top:0;right:0;bottom:0;width:min(460px,100vw);transform:translateX(100%);transition:transform .32s var(--ease)}
+#cart.on{transform:none}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:18px 20px 14px 24px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:22px}
+.dh .x{position:static;background:transparent}
+.db{flex:1;overflow:auto;padding:12px 24px 24px;overscroll-behavior:contain}
+.df{border-top:1px solid var(--line);padding:16px 24px calc(16px + env(safe-area-inset-bottom));display:grid;gap:12px;background:var(--paper)}
+.ci{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.ci img{width:72px;height:72px;border-radius:12px;object-fit:cover;background:color-mix(in srgb,var(--cc,#2e6a4e) 10%,#f3f7f1)}
+.ci img.art{object-fit:contain;padding:4px}
+.ci b{display:block;font-weight:600;line-height:1.3}
+.ci small{color:var(--ink2);font-size:13.5px}
+.ci .row{display:flex;align-items:center;justify-content:space-between;margin-top:8px;gap:8px}
+.ci .qty{height:40px}
+.ci .qty button{width:38px;height:38px;font-size:19px}
+.ci .qty output{min-width:26px;font-size:15px}
+.rm{border:0;background:none;color:var(--ink2);text-decoration:underline;cursor:pointer;font-size:13.5px;padding:6px 0}
+.ci.bad b{color:var(--err)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;font-size:17px}
+.sum b{font-size:22px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg label{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;cursor:pointer;background:#fff}
+.seg label:has(input:checked){border-color:var(--ink);background:color-mix(in srgb,var(--shoot) 22%,#fff)}
+.seg input{position:absolute;opacity:0}
+.seg b{font-weight:600}
+.seg small{font-size:13px;color:var(--ink2)}
+.form{display:grid;gap:14px}
+.legal{font-size:12.5px;color:var(--ink3);margin:0}
+.done{text-align:center;padding:30px 6px}
+.done .ok{width:72px;height:72px;margin:0 auto 18px;border-radius:50%;background:var(--shoot);display:grid;place-items:center}
+.done h3{font-size:24px;margin-bottom:10px}
+/* вход */
+#auth{left:50%;top:50%;width:min(440px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;border-radius:24px;padding:28px 26px 26px;transform:translate(-50%,-48%);opacity:0;transition:transform .28s var(--ease),opacity .2s}
+#auth.on{transform:translate(-50%,-50%);opacity:1}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--bg);border-radius:999px;padding:4px;margin:14px 0 20px}
+.tabs button{height:42px;border:0;border-radius:999px;background:none;font-weight:600;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--paper);box-shadow:0 2px 8px rgba(18,53,43,.1)}
+#auth h2{font-size:24px;padding-right:40px}
+#auth .x{right:14px;top:14px;background:var(--bg)}
+/* подсказка */
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,30px);opacity:0;z-index:90;background:var(--ink);color:#fff;padding:13px 20px;border-radius:14px;font-weight:500;box-shadow:0 12px 30px rgba(10,30,24,.3);transition:transform .25s var(--ease),opacity .25s;pointer-events:none;width:max-content;max-width:calc(100vw - 32px);text-align:center}
+#toast.on{transform:translate(-50%,0);opacity:1}
+#toast.err{background:var(--err)}
+.fly{position:fixed;z-index:95;pointer-events:none;border-radius:16px;object-fit:contain;background:#f3f7f1}
+
+/* ---------- кабинет и админка ---------- */
+.page{padding-top:clamp(24px,4vw,48px);padding-bottom:40px;min-height:70vh}
+.page h1{font-size:clamp(28px,3.4vw,42px);margin-bottom:6px}
+.box{background:var(--paper);border-radius:22px;padding:clamp(18px,2.6vw,30px);margin-top:20px}
+.box h2{font-size:20px;margin-bottom:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ord{border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:12px;background:#fff}
+.ord-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.ord-h b{font-size:17px}
+.ord ul{margin:10px 0 0;padding:0 0 0 18px;color:var(--ink2);font-size:15px}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;padding:4px 11px;border-radius:999px;background:var(--bg);white-space:nowrap}
+.st-new{background:#fff1c7;color:#6b4e00}.st-confirmed{background:#dceefa;color:#14476b}.st-ready{background:#e3f5cf;color:#2d5a12}.st-done{background:#e2e9e5;color:#3a5248}.st-cancelled{background:#f8e0de;color:#8a1f17}
+.adm{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:start}
+.anav{position:sticky;top:90px;display:grid;gap:4px}
+.anav a{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-radius:14px;text-decoration:none;font-weight:600;color:var(--ink2)}
+.anav a:hover{background:rgba(18,53,43,.06)}
+.anav a[aria-current="page"]{background:var(--paper);color:var(--ink);box-shadow:inset 4px 0 0 var(--shoot2)}
+.anav .n{font-size:12.5px;background:var(--shoot);color:var(--ink);border-radius:999px;padding:2px 8px}
+.testnote{background:#fff7d6;color:#5b4a00;border-radius:14px;padding:12px 16px;font-size:14px;margin-top:14px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.tools .search{max-width:340px;min-width:200px}
+.tools select{height:50px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);padding:0 16px;font-size:15px}
+.tools .btn{margin-left:auto}
+.plist{margin-top:16px;display:grid;gap:8px}
+.prow{display:grid;grid-template-columns:64px minmax(0,1fr) auto auto;grid-template-areas:'img nm tg btn';gap:14px;align-items:center;background:var(--paper);border-radius:16px;padding:10px 14px 10px 10px;border-left:6px solid var(--cc,#ccc)}
+.prow img{grid-area:img;width:64px;height:64px;border-radius:12px;object-fit:cover;background:#f1f6ef}
+.prow .nm{grid-area:nm;min-width:0}.prow .tg{grid-area:tg;display:flex;gap:16px;flex-wrap:wrap}.prow .btn{grid-area:btn}
+.prow img.art{object-fit:contain;padding:3px}
+.prow b{display:block;font-weight:600;line-height:1.3}
+.prow small{color:var(--ink3);font-size:13px}
+.prow.off{opacity:.55}
+.sw{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:500;color:var(--ink2);cursor:pointer;white-space:nowrap}
+.sw input{appearance:none;width:42px;height:26px;border-radius:999px;background:#c6d2cb;position:relative;cursor:pointer;transition:background .15s;flex:none;margin:0}
+.sw input::after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s var(--ease);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.sw input:checked{background:#3f9a55}
+.sw input:checked::after{transform:translateX(16px)}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:24px;align-items:start}
+.ed-prev{position:sticky;top:90px}
+.ed-prev .card{pointer-events:none}
+.ed-prev p{font-size:13px;color:var(--ink3);margin:10px 0 0;text-align:center}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) 140px 44px;gap:8px;margin-bottom:8px}
+.vrow input{min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:15px;width:100%}
+.vrow button{border:0;background:var(--bg);border-radius:12px;cursor:pointer;font-size:20px}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.photo{position:relative;border-radius:14px;overflow:hidden;background:#eef3ef;aspect-ratio:1/1}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .pb{position:absolute;inset:auto 6px 6px 6px;display:flex;gap:4px;justify-content:space-between}
+.photo .pb button{width:34px;height:34px;border-radius:10px;border:0;background:rgba(255,255,255,.94);cursor:pointer;font-size:16px;font-weight:700}
+.photo .cover{position:absolute;left:6px;top:6px;background:var(--shoot);font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px}
+.upl{display:grid;place-items:center;gap:6px;border:2px dashed var(--line);border-radius:14px;aspect-ratio:1/1;cursor:pointer;text-align:center;font-size:14px;font-weight:600;color:var(--ink2);padding:10px}
+.upl:hover{border-color:var(--ink3);background:rgba(255,255,255,.5)}
+.upl input{position:absolute;opacity:0;width:1px;height:1px}
+.lightset{display:flex;gap:8px;flex-wrap:wrap}
+.lightset label{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 14px;border:1.5px solid var(--line);border-radius:999px;cursor:pointer;background:#fff;font-weight:500;font-size:15px}
+.lightset label:has(input:checked){border-color:var(--ink);background:color-mix(in srgb,var(--shoot) 25%,#fff)}
+.lightset input{position:absolute;opacity:0}
+.savebar{position:sticky;bottom:0;z-index:20;display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);padding:14px 0 calc(14px + env(safe-area-inset-bottom));margin-top:20px;border-top:1px solid var(--line)}
+.savebar .msg{font-weight:600;font-size:15px;margin-right:auto}
+.savebar .msg.err{color:var(--err)}
+.savebar .msg.ok{color:var(--ok)}
+.crow{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:10px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:8px 10px;margin-top:8px}
+.crow input[type=color]{width:40px;height:40px;border:0;padding:0;background:none;cursor:pointer}
+.crow input[type=text]{min-height:42px;border:1.5px solid transparent;border-radius:10px;padding:8px 10px;font-size:15px;font-weight:600;background:transparent}
+.crow input[type=text]:focus{border-color:var(--line);background:#fff;outline:none}
+.crow .mini{display:flex;gap:4px}
+.crow .mini button{width:38px;height:38px;border-radius:10px;border:0;background:var(--bg);cursor:pointer}
+.utable{width:100%;border-collapse:collapse;font-size:15px}
+.utable th{text-align:left;font-size:13px;color:var(--ink3);font-weight:600;padding:8px 10px}
+.utable td{padding:12px 10px;border-top:1px solid var(--line);vertical-align:middle}
+.utable select{height:40px;border-radius:10px;border:1.5px solid var(--line);padding:0 10px;background:#fff}
+.ofl{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-top:16px;padding-bottom:4px}
+.ord select{height:40px;border-radius:999px;border:1.5px solid var(--line);padding:0 12px;background:#fff;font-weight:600}
+.ord .meta{display:flex;gap:6px 18px;flex-wrap:wrap;margin-top:10px;font-size:15px}
+.ord .meta a{font-weight:600}
+.loading{padding:40px 0;color:var(--ink2)}
+
+/* ---------- нижняя панель на телефоне ---------- */
+.tabbar{display:none}
+@media (max-width:1000px){
+ .nav{display:none}
+ .adm{grid-template-columns:1fr}
+ .anav{position:static;display:flex;overflow-x:auto;scrollbar-width:none;gap:6px}
+ .anav a{flex:none;padding:10px 14px}
+ .anav a[aria-current="page"]{box-shadow:inset 0 -3px 0 var(--shoot2)}
+ .ed{grid-template-columns:1fr}
+ .ed-prev{display:none}
+}
+@media (max-width:760px){
+ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+ .top .wrap{height:62px;gap:10px}
+ .brand small{display:none}
+ .brand .mk{width:34px;height:34px}
+ #accTop,#cartTop{display:none}
+ .hero{grid-template-columns:1fr;min-height:0;gap:0;padding-top:18px}
+ .hero h1{max-width:none}
+ .hero p{margin:14px 0 22px}
+ .hero-copy{padding-bottom:6px}
+ .hero-art{height:min(48vh,400px);min-height:300px;order:2;margin-top:4px}
+ .hero .cta .btn{flex:1}
+ .stake{width:104px;left:2%;bottom:6%;padding:10px 10px 26px}
+ .stake b{font-size:11.5px}
+ .stake span{font-size:11px}
+ .search{max-width:none;min-width:0;width:100%;flex-basis:100%}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+ .cb{padding:11px 11px 0}
+ .cb h3{font-size:14.5px}
+ .lat{font-size:12.5px}
+ .tags{gap:6px;font-size:12px}
+ .tags li:nth-child(n+3){display:none}
+ .buy{flex-direction:column;align-items:stretch;gap:8px}
+ .pr{font-size:16px}
+ .add{justify-content:center;height:40px}
+ .card-in{clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),50% 100%,0 calc(100% - 18px));padding-bottom:22px}
+ .steps,.ways,.two{grid-template-columns:1fr}
+ #sheet{left:0;right:0;top:auto;bottom:0;width:100%;max-height:94vh;border-radius:24px 24px 0 0;transform:translateY(100%);opacity:1}
+ #sheet.on{transform:none}
+ .pv{grid-template-columns:1fr}
+ .gal-track{min-height:0}
+ .gal-track img{max-height:52vh}
+ .pi{padding:20px 20px calc(24px + env(safe-area-inset-bottom))}
+ .buyrow{position:sticky;bottom:0;background:var(--paper);padding:10px 0 0}
+ #cart{width:100vw}
+ #auth{left:0;right:0;top:auto;bottom:0;width:100%;border-radius:24px 24px 0 0;transform:translateY(100%);opacity:1;padding-bottom:calc(26px + env(safe-area-inset-bottom))}
+ #auth.on{transform:none}
+ .tabbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:45;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+ .tabbar a,.tabbar button{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border:0;background:none;font-size:12px;font-weight:600;text-decoration:none;color:var(--ink2);cursor:pointer;border-radius:12px}
+ .tabbar .on{color:var(--ink)}
+ .tabbar .badge{top:0;right:calc(50% - 26px)}
+ #toast{bottom:calc(80px + env(safe-area-inset-bottom))}
+ .savebar{bottom:calc(62px + env(safe-area-inset-bottom));padding-bottom:12px;margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1);padding-left:var(--pad);padding-right:var(--pad)}
+ .savebar .msg{flex-basis:100%;font-size:14px}
+ .savebar .btn{flex:1}
+ .prow{grid-template-columns:56px minmax(0,1fr) auto;grid-template-areas:'img nm btn' 'img tg tg';row-gap:10px;align-items:start}
+ .prow img{width:56px;height:56px}
+ .vrow{grid-template-columns:minmax(0,1fr) 104px 44px}
+ .tools .btn{margin-left:0;width:100%}
+ .utable thead{display:none}
+ .utable tr{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px 0;border-top:1px solid var(--line)}
+ .utable td{border:0;padding:0}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></symbol>
+ <symbol id="i-part" viewBox="0 0 24 24"><path d="M12 5.5a6.5 6.5 0 1 0 0 13z" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="6.5"/><path d="M12 1.8v2M12 20.2v2M3.4 12h-1.6M22.2 12h-1.6"/></symbol>
+ <symbol id="i-shade" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+ <symbol id="i-frost" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M3.8 16.8l16.4-9.6M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></symbol>
+ <symbol id="i-height" viewBox="0 0 24 24"><path d="M12 3v18M8 6.5 12 3l4 3.5M8 17.5l4 3.5 4-3.5"/></symbol>
+ <symbol id="i-soil" viewBox="0 0 24 24"><path d="M3 15h18M5 19h14M12 15V8M12 10c-3.5 0-5-2-5-5 3.2 0 5 1.8 5 5zM12 9.5c0-3 1.7-4.8 5-4.8 0 3-1.7 4.8-5 4.8z"/></symbol>
+ <symbol id="i-season" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+ <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12.2a1.5 1.5 0 0 1-1.5 1.3H7.7a1.5 1.5 0 0 1-1.5-1.3z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></symbol>
+ <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6"/></symbol>
+ <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19c3-5 6-8 10-10"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.3a11 11 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 4 3.5 10.8l6 2.2 2.2 6 3.3-4.3 4.5 3.3z"/><path d="m9.5 13 5.5-4.5"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+ <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+</svg>
+
+<div id="notice"></div>
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#/" aria-label="На главную">
+   <span class="mk"><svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true"><path d="M32 54V30" stroke="#cdee5c" stroke-width="5" stroke-linecap="round"/><path d="M32 34C20 34 15 25 15 16c11 0 17 7 17 18zM32 30c0-10 6-17 17-17 0 10-6 17-17 17z" fill="#cdee5c"/></svg></span>
+   <span><b data-s="name">Балтийский сад</b><small data-s="tagline">Питомник растений в Калининграде</small></span>
+  </a>
+  <nav class="nav" aria-label="Разделы">
+   <a href="#catalog">Каталог</a><a href="#how">Как заказать</a><a href="#contacts">Доставка и контакты</a>
+  </nav>
+  <div class="acts">
+   <button class="ib" id="accTop" type="button"><svg class="i"><use href="#i-user"/></svg><span class="lbl">Войти</span></button>
+   <button class="ib" id="cartTop" type="button" aria-label="Корзина"><svg class="i"><use href="#i-bag"/></svg><span>Корзина</span><span class="badge" hidden>0</span></button>
+  </div>
+ </div>
+</header>
+
+<main id="home">
+ <section class="wrap hero" aria-label="Питомник">
+  <div class="hero-copy">
+   <h1 data-s="hero_title">Саженцы, которые приживутся в калининградском саду</h1>
+   <p data-s="hero_text">Хвойные, плодовые, ягодные и декоративные растения в контейнерах.</p>
+   <div class="cta"><a class="btn pri" href="#catalog">Выбрать растения</a><a class="btn" href="#how">Как заказать</a></div>
+   <p class="instock" id="instock" hidden><i></i><span></span></p>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+   <canvas id="sapling"></canvas>
+   <div class="stake"><b data-s="name">Балтийский сад</b><span>выращено в нашем климате</span></div>
+  </div>
+ </section>
+
+ <section class="wrap sec" id="catalog" aria-labelledby="catH">
+  <div class="sec-h">
+   <h2 id="catH">Каталог</h2>
+   <label class="search"><svg class="i"><use href="#i-search"/></svg><span class="vh">Поиск растений</span><input id="q" type="search" placeholder="Туя, голубика, гортензия…" autocomplete="off" enterkeyhint="search"></label>
+  </div>
+  <div class="rail" id="rail" role="toolbar" aria-label="Категории"></div>
+  <div class="filters" id="filters" role="toolbar" aria-label="Фильтры">
+   <button class="chip" type="button" data-light="sun" aria-pressed="false"><svg class="i"><use href="#i-sun"/></svg>Солнце</button>
+   <button class="chip" type="button" data-light="part" aria-pressed="false"><svg class="i"><use href="#i-part"/></svg>Полутень</button>
+   <button class="chip" type="button" data-light="shade" aria-pressed="false"><svg class="i"><use href="#i-shade"/></svg>Тень</button>
+   <span class="sep"></span>
+   <button class="chip" type="button" id="fStock" aria-pressed="false">Только в наличии</button>
+   <button class="chip" type="button" id="fHit" aria-pressed="false">Хиты сезона</button>
+   <select class="sort" id="sort" aria-label="Сортировка">
+    <option value="pop">Сначала популярные</option><option value="cheap">Сначала дешевле</option><option value="exp">Сначала дороже</option><option value="name">По названию</option>
+   </select>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+ </section>
+
+ <section class="wrap sec" id="how" aria-labelledby="howH">
+  <div class="sec-h"><h2 id="howH">Как заказать</h2></div>
+  <ol class="steps">
+   <li><b>Выберите растения</b><p>Добавьте в корзину нужные растения и размеры. Регистрироваться не обязательно.</p></li>
+   <li><b>Оформите заказ</b><p>Оставьте имя и телефон. Мы перезвоним, подтвердим наличие и время.</p></li>
+   <li><b>Заберите или получите</b><p>Приезжайте в питомник за собранным заказом или примите доставку.</p></li>
+  </ol>
+ </section>
+
+ <section class="wrap sec" id="contacts" aria-labelledby="contH">
+  <div class="sec-h"><h2 id="contH">Доставка и контакты</h2></div>
+  <div class="ways">
+   <div class="way">
+    <h3>Самовывоз из питомника</h3>
+    <p class="muted" data-s="pickup_text"></p>
+    <p class="cline"><svg class="i"><use href="#i-pin"/></svg><span data-s="address"></span></p>
+    <p class="cline"><svg class="i"><use href="#i-clock"/></svg><span data-s="hours"></span></p>
+    <a class="btn sm" id="mapLink" href="#" target="_blank" rel="noopener" hidden>Открыть на карте</a>
+   </div>
+   <div class="way dark">
+    <h3>Доставка</h3>
+    <p class="muted" data-s="delivery_text"></p>
+    <div id="contactLines"></div>
+   </div>
+  </div>
+ </section>
+ <footer><div class="wrap"><span>© <span id="yr"></span> <span data-s="name"></span></span><span data-s="address"></span></div></footer>
+</main>
+
+<main id="view" hidden></main>
+
+<div class="scrim" id="scrim" hidden></div>
+<section class="panel" id="sheet" role="dialog" aria-modal="true" aria-labelledby="pvName" hidden></section>
+<aside class="panel" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartH" hidden></aside>
+<section class="panel" id="auth" role="dialog" aria-modal="true" aria-labelledby="authH" hidden></section>
+
+<nav class="tabbar" aria-label="Быстрые действия">
+ <a href="#catalog" id="tbCat"><svg class="i"><use href="#i-grid"/></svg>Каталог</a>
+ <button type="button" id="tbCart"><svg class="i"><use href="#i-bag"/></svg>Корзина<span class="badge" hidden>0</span></button>
+ <button type="button" id="tbAcc"><svg class="i"><use href="#i-user"/></svg><span>Войти</span></button>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="seed">{"categories":[{"id":1,"name":"Хвойные","slug":"hvoynye","color":"#2e6a4e","sort":0},{"id":2,"name":"Плодовые деревья","slug":"plodovye","color":"#e2843b","sort":1},{"id":3,"name":"Ягодные кустарники","slug":"yagodnye","color":"#6d3b78","sort":2},{"id":4,"name":"Розы","slug":"rozy","color":"#cf4a71","sort":3},{"id":5,"name":"Декоративные кустарники","slug":"kustarniki","color":"#2f7aa6","sort":4},{"id":6,"name":"Многолетники","slug":"mnogoletniki","color":"#c49a20","sort":5}],"products":[{"category_id":1,"slug":"tuya-smaragd","name":"Туя западная «Смарагд»","latin":"Thuja occidentalis 'Smaragd'","variants":[{"label":"C3, 60–80 см","price":990},{"label":"C5, 80–100 см","price":1490},{"label":"C10, 120–140 см","price":2900}],"price":990,"old_price":0,"art":{"k":"thuja","c":"#2f7d4f"},"specs":{"height":"4–5 м, ширина 1–1,5 м","light":["sun","part"],"frost":"до −35 °C","soil":"Любая садовая, без застоя воды","season":"Вечнозелёная"},"description":"Узкая плотная колонна, которая держит форму без стрижки и не буреет зимой. Лучшее растение для живой изгороди вдоль забора: высаживайте через 60–70 см. Первые две весны притеняйте от яркого солнца.","hit":1,"in_stock":1,"active":1,"images":[],"id":1,"sort":0},{"category_id":1,"slug":"tuya-brabant","name":"Туя западная «Брабант»","latin":"Thuja occidentalis 'Brabant'","variants":[{"label":"C3, 80–100 см","price":890},{"label":"C10, 150–170 см","price":2600}],"price":890,"old_price":0,"art":{"k":"thuja","c":"#4a8a3c","w":1.25},"specs":{"height":"до 5 м при стрижке","light":["sun","part"],"frost":"до −35 °C","soil":"Влажная, плодородная","season":"Вечнозелёная"},"description":"Самая быстрорастущая из туй — прибавляет до 30 см в год. Конус шире, чем у «Смарагда», поэтому на изгородь нужно меньше растений. Хорошо переносит стрижку.","hit":0,"in_stock":1,"active":1,"images":[],"id":2,"sort":1},{"category_id":1,"slug":"el-glauka-globoza","name":"Ель колючая «Глаука Глобоза»","latin":"Picea pungens 'Glauca Globosa'","variants":[{"label":"C5, 40–50 см","price":2900},{"label":"C15, 70–80 см","price":6900}],"price":2900,"old_price":0,"art":{"k":"spruce","c":"#7fa6b5","w":1.6},"specs":{"height":"1–1,5 м","light":["sun"],"frost":"до −40 °C","soil":"Дренированная","season":"Вечнозелёная"},"description":"Карликовая голубая ель с плотной округлой кроной. Растёт медленно, поэтому подходит для небольших участков, альпинариев и контейнеров на террасе. Цвет хвои ярче всего на солнце.","hit":1,"in_stock":1,"active":1,"images":[],"id":3,"sort":2},{"category_id":1,"slug":"mozhzhevelnik-blu-chip","name":"Можжевельник горизонтальный «Блю Чип»","latin":"Juniperus horizontalis 'Blue Chip'","variants":[{"label":"C2, ⌀ 20–30 см","price":590},{"label":"C5, ⌀ 40–50 см","price":1190}],"price":590,"old_price":0,"art":{"k":"juniper","c":"#6f9aa8"},"specs":{"height":"20–30 см, ширина до 1,5 м","light":["sun"],"frost":"до −40 °C","soil":"Песчаная, лёгкая","season":"Вечнозелёный"},"description":"Стелющийся почвопокровник с серебристо-голубой хвоей, к зиме она становится сливовой. Закрывает склоны, края дорожек и камни, сдерживает сорняки.","hit":0,"in_stock":1,"active":1,"images":[],"id":4,"sort":3},{"category_id":1,"slug":"sosna-mugus","name":"Сосна горная «Мугус»","latin":"Pinus mugo var. mugus","variants":[{"label":"C3, 30–40 см","price":1290},{"label":"C10, 50–60 см","price":3400}],"price":1290,"old_price":0,"art":{"k":"pine","c":"#3f7a45"},"specs":{"height":"1,5–2 м","light":["sun"],"frost":"до −40 °C","soil":"Любая, кроме заболоченной","season":"Вечнозелёная"},"description":"Неприхотливая подушковидная сосна для солнечных мест. Легко формируется в «облака» прищипкой молодых свечей в мае. Не боится морских ветров.","hit":0,"in_stock":1,"active":1,"images":[],"id":5,"sort":4},{"category_id":2,"slug":"yablonya-antonovka","name":"Яблоня «Антоновка»","latin":"Malus domestica 'Antonovka'","variants":[{"label":"2 года, ЗКС","price":1290}],"price":1290,"old_price":0,"art":{"k":"tree","c":"#d8d35a"},"specs":{"height":"до 5 м","light":["sun"],"frost":"до −35 °C","soil":"Суглинок, без застоя воды","season":"Урожай в сентябре"},"description":"Классический зимний сорт с ароматными кисло-сладкими яблоками. Плоды хранятся до января и хороши для мочения и пирогов. Начинает плодоносить на 5–6 год.","hit":1,"in_stock":1,"active":1,"images":[],"id":6,"sort":5},{"category_id":2,"slug":"yablonya-melba","name":"Яблоня «Мельба»","latin":"Malus domestica 'Melba'","variants":[{"label":"2 года, ЗКС","price":1290}],"price":1290,"old_price":0,"art":{"k":"tree","c":"#d9473a"},"specs":{"height":"3–4 м","light":["sun"],"frost":"до −30 °C","soil":"Плодородная, рыхлая","season":"Урожай в конце августа"},"description":"Летне-осенний сорт с красными полосатыми яблоками и карамельным вкусом. Плодоносит рано — на 3–4 год после посадки.","hit":0,"in_stock":1,"active":1,"images":[],"id":7,"sort":6},{"category_id":2,"slug":"grusha-chizhovskaya","name":"Груша «Чижовская»","latin":"Pyrus communis 'Chizhovskaya'","variants":[{"label":"2 года, ЗКС","price":1390}],"price":1390,"old_price":0,"art":{"k":"tree","c":"#c9cf4e","shape":"pear"},"specs":{"height":"2,5–3 м","light":["sun"],"frost":"до −30 °C","soil":"Плодородная, влажная","season":"Урожай в конце августа"},"description":"Невысокая груша с жёлто-зелёными плодами с румянцем. Частично самоплодна, но с соседом-опылителем урожай заметно больше.","hit":0,"in_stock":1,"active":1,"images":[],"id":8,"sort":7},{"category_id":2,"slug":"chereshnya-revna","name":"Черешня «Ревна»","latin":"Prunus avium 'Revna'","variants":[{"label":"2 года, ЗКС","price":1590}],"price":1590,"old_price":0,"art":{"k":"tree","c":"#8e1b2a","small":1},"specs":{"height":"до 4 м","light":["sun"],"frost":"до −30 °C","soil":"Лёгкая, плодородная","season":"Урожай в июле"},"description":"Зимостойкая черешня с тёмно-красными плотными ягодами, которые не трескаются в дождь. Нужен опылитель — другая черешня рядом.","hit":0,"in_stock":0,"active":1,"images":[],"id":9,"sort":8},{"category_id":2,"slug":"sliva-renklod","name":"Слива «Ренклод зелёный»","latin":"Prunus domestica 'Reine Claude Verte'","variants":[{"label":"2 года, ЗКС","price":1390}],"price":1390,"old_price":0,"art":{"k":"tree","c":"#9fbf55","small":1},"specs":{"height":"до 5 м","light":["sun"],"frost":"до −28 °C","soil":"Суглинок, влажная","season":"Урожай в августе"},"description":"Медовые зелёно-жёлтые сливы с тающей мякотью. Любит тёплое защищённое место — в мягкой калининградской зиме чувствует себя хорошо.","hit":0,"in_stock":1,"active":1,"images":[],"id":10,"sort":9},{"category_id":3,"slug":"golubika-blyukrop","name":"Голубика высокорослая «Блюкроп»","latin":"Vaccinium corymbosum 'Bluecrop'","variants":[{"label":"C2, 30–40 см","price":790},{"label":"C3, 50–60 см","price":1190}],"price":790,"old_price":0,"art":{"k":"berry","c":"#4a5fa8"},"specs":{"height":"1,5–2 м","light":["sun","part"],"frost":"до −30 °C","soil":"Кислая, pH 4–5","season":"Урожай в июле–августе"},"description":"Самый надёжный сорт голубики: крупные ягоды, урожай до 6 кг с куста. Сажайте в кислый торф с хвойной подстилкой — от этого зависит, приживётся ли куст.","hit":1,"in_stock":1,"active":1,"images":[],"id":11,"sort":10},{"category_id":3,"slug":"smorodina-yadryonaya","name":"Смородина чёрная «Ядрёная»","latin":"Ribes nigrum 'Yadrenaya'","variants":[{"label":"2 года, ЗКС","price":490}],"price":490,"old_price":0,"art":{"k":"berry","c":"#1f1b26"},"specs":{"height":"1–1,5 м","light":["sun","part"],"frost":"до −35 °C","soil":"Плодородная, влажная","season":"Урожай в июле"},"description":"Один из самых крупноплодных сортов: ягоды размером с вишню. Вкус кисло-сладкий, хорош для варенья и заморозки.","hit":0,"in_stock":1,"active":1,"images":[],"id":12,"sort":11},{"category_id":3,"slug":"malina-polka","name":"Малина ремонтантная «Полка»","latin":"Rubus idaeus 'Polka'","variants":[{"label":"Саженец, ЗКС","price":390},{"label":"Комплект из 5 саженцев","price":1690}],"price":390,"old_price":0,"art":{"k":"cane","c":"#c8213f"},"specs":{"height":"1,2–1,5 м","light":["sun"],"frost":"до −30 °C","soil":"Рыхлая, плодородная","season":"Урожай с августа до заморозков"},"description":"Ремонтантная малина плодоносит на побегах текущего года, поэтому осенью кусты просто скашивают — никаких укрытий. Ягоды крупные и плотные.","hit":0,"in_stock":1,"active":1,"images":[],"id":13,"sort":12},{"category_id":3,"slug":"kryzhovnik-komandor","name":"Крыжовник «Командор»","latin":"Ribes uva-crispa 'Komandor'","variants":[{"label":"2 года, ЗКС","price":490}],"price":490,"old_price":0,"art":{"k":"berry","c":"#7a2e2a"},"specs":{"height":"1–1,2 м","light":["sun"],"frost":"до −30 °C","soil":"Плодородная","season":"Урожай в июле"},"description":"Почти без шипов — собирать ягоды можно без перчаток. Сладкие тёмно-красные ягоды, устойчив к мучнистой росе.","hit":0,"in_stock":1,"active":1,"images":[],"id":14,"sort":13},{"category_id":4,"slug":"roza-leonardo","name":"Роза флорибунда «Леонардо да Винчи»","latin":"Rosa 'Leonardo da Vinci'","variants":[{"label":"C3, 2 года","price":890}],"price":890,"old_price":0,"art":{"k":"rose","c":"#e86f97"},"specs":{"height":"80–100 см","light":["sun"],"frost":"до −25 °C, с укрытием","soil":"Плодородная, дренированная","season":"Цветёт с июня до осени"},"description":"Густомахровые розовые цветки старинной формы собраны в кисти и не выгорают на солнце. Устойчива к дождю и болезням.","hit":1,"in_stock":1,"active":1,"images":[],"id":15,"sort":14},{"category_id":4,"slug":"roza-flammentanc","name":"Роза плетистая «Фламментанц»","latin":"Rosa 'Flammentanz'","variants":[{"label":"C3, 2 года","price":990}],"price":990,"old_price":0,"art":{"k":"rose","c":"#c8162f","climb":1},"specs":{"height":"3–5 м","light":["sun"],"frost":"до −30 °C","soil":"Плодородная","season":"Цветёт в июне–июле"},"description":"Одна из самых зимостойких плетистых роз: зимует без снятия с опоры. Ярко-красные полумахровые цветки покрывают арку целиком.","hit":0,"in_stock":1,"active":1,"images":[],"id":16,"sort":15},{"category_id":4,"slug":"roza-vesterland","name":"Роза парковая «Вестерланд»","latin":"Rosa 'Westerland'","variants":[{"label":"C3, 2 года","price":890}],"price":890,"old_price":0,"art":{"k":"rose","c":"#f08a3c"},"specs":{"height":"1,5–2 м","light":["sun","part"],"frost":"до −30 °C","soil":"Плодородная","season":"Цветёт волнами всё лето"},"description":"Абрикосово-оранжевые душистые цветки на мощном кусте. Хорошо смотрится одна на газоне или у входа в дом.","hit":0,"in_stock":1,"active":1,"images":[],"id":17,"sort":16},{"category_id":5,"slug":"gortenziya-vanilla-freyz","name":"Гортензия метельчатая «Ванилла Фрейз»","latin":"Hydrangea paniculata 'Vanille Fraise'","variants":[{"label":"C3, 40–50 см","price":990},{"label":"C5, 60–80 см","price":1590}],"price":990,"old_price":0,"art":{"k":"hydrangea","c":"#f3d9dc","c2":"#d9677f"},"specs":{"height":"1,5–2 м","light":["sun","part"],"frost":"до −35 °C","soil":"Кислая или нейтральная","season":"Цветёт с июля до сентября"},"description":"Метёлки распускаются белыми и к осени становятся клубнично-розовыми — на кусте одновременно два цвета. Цветёт в год посадки.","hit":1,"in_stock":1,"active":1,"images":[],"id":18,"sort":17},{"category_id":5,"slug":"gortenziya-endless-summer","name":"Гортензия крупнолистная «Эндлесс Саммер»","latin":"Hydrangea macrophylla 'Endless Summer'","variants":[{"label":"C3, 30–40 см","price":1290}],"price":1290,"old_price":0,"art":{"k":"hydrangea","c":"#8fb3e6","c2":"#5677c6","ball":1},"specs":{"height":"1–1,5 м","light":["part"],"frost":"до −25 °C, с укрытием","soil":"Кислая, влажная","season":"Цветёт с июня до осени"},"description":"Цветёт и на прошлогодних, и на новых побегах, поэтому даже после суровой зимы будут шапки. На кислой почве цветки голубые, на щелочной — розовые.","hit":0,"in_stock":1,"active":1,"images":[],"id":19,"sort":18},{"category_id":5,"slug":"spireya-goldfleym","name":"Спирея японская «Голдфлейм»","latin":"Spiraea japonica 'Goldflame'","variants":[{"label":"C2, 20–30 см","price":490}],"price":490,"old_price":0,"art":{"k":"spirea","c":"#e9a53a","c2":"#e07aa8"},"specs":{"height":"60–80 см","light":["sun"],"frost":"до −35 °C","soil":"Любая","season":"Цветёт в июне–июле"},"description":"Листья весной огненно-оранжевые, летом золотистые, осенью медные, а в июне — розовые цветки-щитки. Для низких бордюров.","hit":0,"in_stock":1,"active":1,"images":[],"id":20,"sort":19},{"category_id":5,"slug":"siren-krasavica-moskvy","name":"Сирень «Красавица Москвы»","latin":"Syringa vulgaris 'Krasavitsa Moskvy'","variants":[{"label":"C3, 50–60 см","price":1190}],"price":1190,"old_price":1390,"art":{"k":"lilac","c":"#efe4f2","c2":"#c9a7d6"},"specs":{"height":"3–4 м","light":["sun"],"frost":"до −40 °C","soil":"Плодородная, нейтральная","season":"Цветёт в мае"},"description":"Знаменитый сорт Колесникова: махровые жемчужно-белые цветки с розовым оттенком в бутонах и сильным ароматом.","hit":0,"in_stock":1,"active":1,"images":[],"id":21,"sort":20},{"category_id":6,"slug":"lavanda-hidkot","name":"Лаванда узколистная «Хидкот»","latin":"Lavandula angustifolia 'Hidcote'","variants":[{"label":"P9","price":290},{"label":"C2","price":490}],"price":290,"old_price":0,"art":{"k":"lavender","c":"#6a4fb0"},"specs":{"height":"40–50 см","light":["sun"],"frost":"до −25 °C","soil":"Сухая, известковая","season":"Цветёт в июле–августе"},"description":"Компактная лаванда с тёмно-фиолетовыми колосьями и сильным ароматом. Нужно солнце и хороший дренаж — в сырой почве выпревает.","hit":0,"in_stock":1,"active":1,"images":[],"id":22,"sort":21},{"category_id":6,"slug":"hosta-frensis-uilyams","name":"Хоста «Фрэнсис Уильямс»","latin":"Hosta 'Frances Williams'","variants":[{"label":"P9","price":390},{"label":"C2","price":690}],"price":390,"old_price":0,"art":{"k":"hosta","c":"#5f8f8a","c2":"#cfd37a"},"specs":{"height":"60–70 см","light":["part","shade"],"frost":"до −35 °C","soil":"Влажная, плодородная","season":"Листья с мая до заморозков"},"description":"Крупные сизые листья с широкой золотистой каймой. Украшает тенистые углы, где другие растения не растут.","hit":0,"in_stock":1,"active":1,"images":[],"id":23,"sort":22},{"category_id":6,"slug":"pion-sara-bernar","name":"Пион молочноцветковый «Сара Бернар»","latin":"Paeonia lactiflora 'Sarah Bernhardt'","variants":[{"label":"Деленка 3–5 почек","price":690}],"price":690,"old_price":0,"art":{"k":"peony","c":"#f2a7bd"},"specs":{"height":"90–100 см","light":["sun"],"frost":"до −40 °C","soil":"Плодородный суглинок","season":"Цветёт в июне"},"description":"Поздний розовый пион с огромными махровыми цветками и сладким ароматом. Растёт на одном месте десятилетиями.","hit":0,"in_stock":1,"active":1,"images":[],"id":24,"sort":23}],"settings":{"name":"Балтийский сад","tagline":"Питомник растений в Калининграде","hero_title":"Саженцы, которые приживутся в калининградском саду","hero_text":"Хвойные, плодовые, ягодные и декоративные растения в контейнерах. Выбирайте на сайте — соберём заказ к самовывозу или привезём.","phone":"+7 (900) 000-00-00","email":"","notify_email":"","address":"Калининград, адрес питомника","hours":"Ежедневно с 9:00 до 20:00","map_url":"","telegram":"","whatsapp":"","pickup_text":"Заберите заказ в питомнике в удобное время: мы позвоним, когда всё будет собрано.","delivery_text":"Привезём по Калининграду и области. Стоимость зависит от адреса и объёма заказа — назовём её при звонке."}}</script>
+<script>
+/* ---------- иллюстрации растений в контейнерах: заменяются фото из админки ---------- */
+const Art=(()=>{
+ const rng=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCodeAt(0),16777619);return()=>{h+=0x6D2B79F5;let t=h;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}};
+ const hex=c=>{c=String(c||'#5a8f4a').replace('#','');if(c.length===3)c=c.split('').map(x=>x+x).join('');const n=parseInt(c,16)||0;return[n>>16&255,n>>8&255,n&255]};
+ const mix=(a,b,t)=>{const A=hex(a),B=hex(b);return'#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
+ const f=n=>+n.toFixed(1);
+ const E=(x,y,rx,ry,c,r=0,o)=>`<ellipse cx="${f(x)}" cy="${f(y)}" rx="${f(rx)}" ry="${f(ry)}"${r?` transform="rotate(${f(r)} ${f(x)} ${f(y)})"`:''} fill="${c}"${o?` opacity="${o}"`:''}/>`;
+ const C=(x,y,r,c,o)=>`<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" fill="${c}"${o?` opacity="${o}"`:''}/>`;
+ const L=(x1,y1,x2,y2,c,w,cap='round')=>`<path d="M${f(x1)} ${f(y1)}L${f(x2)} ${f(y2)}" stroke="${c}" stroke-width="${f(w)}" stroke-linecap="${cap}" fill="none"/>`;
+ const Q=(x1,y1,cx,cy,x2,y2,c,w)=>`<path d="M${f(x1)} ${f(y1)}Q${f(cx)} ${f(cy)} ${f(x2)} ${f(y2)}" stroke="${c}" stroke-width="${f(w)}" stroke-linecap="round" fill="none"/>`;
+ const leaf=(x,y,len,w,ang,c)=>`<path d="M0 0Q${f(w/2)} ${f(-len*.45)} 0 ${f(-len)}Q${f(-w/2)} ${f(-len*.45)} 0 0Z" transform="translate(${f(x)} ${f(y)}) rotate(${f(ang)})" fill="${c}"/>`;
+ const G=['#24573a','#2f6b3f','#3f8a4a','#5aa04f','#8cc35a'];
+ const pot=(R,small)=>{const x=150,top=small?222:214,h=small?56:64,wt=small?92:112,wb=small?72:86;
+  return E(150,286,small?66:82,7,'#12352b',0,.14)+`<path d="M${x-wt/2} ${top}L${x+wt/2} ${top}L${x+wb/2} ${top+h}L${x-wb/2} ${top+h}Z" fill="#2b302d"/>`+
+   `<path d="M${x-wt/2+8} ${top+8}L${x-wt/2+16} ${top+8}L${x-wb/2+14} ${top+h-6}L${x-wb/2+8} ${top+h-6}Z" fill="#454c47"/>`+
+   E(x,top-3,wt/2-2,6,'#4b3a2b')+`<rect x="${x-wt/2-4}" y="${top-2}" width="${wt+8}" height="11" rx="3" fill="#3a403c"/>`};
+ const K={};
+ K.thuja=(R,a)=>{let s='';const w=a.w||1,H=168,base=210,c=a.c||'#2f7d4f',d=mix(c,'#0f2a1c',.45),l=mix(c,'#c8e67a',.35);
+  for(let i=0;i<22;i++){const t=i/21,y=base-t*H,wd=(34*w)*(1-Math.pow(t,1.5)*.86)*(.86+R()*.28);s+=E(150+(R()-.5)*6,y,wd,15+R()*6,i%2?c:d)}
+  for(let i=0;i<26;i++){const t=R()*.92,y=base-t*H,wd=(34*w)*(1-Math.pow(t,1.5)*.86);s+=E(150-wd*.35+(R()-.5)*wd*.5,y,wd*.32,7+R()*5,R()<.5?l:mix(c,l,.5),-20+R()*40,.85)}
+  return s+E(150,base-H-6,7,12,c)};
+ K.spruce=(R,a)=>{let s='';const c=a.c||'#4f7f8f',d=mix(c,'#0f2a2c',.45),l=mix(c,'#e6f2f5',.35);
+  if((a.w||1)>=1.4){const cx=150,cy=148,r=70,pts=[];for(let i=0;i<150;i++){const an=R()*Math.PI*2,rr=Math.sqrt(R())*r;pts.push([cx+Math.cos(an)*rr*1.12,cy+Math.sin(an)*rr*.86])}
+   pts.sort((p,q)=>p[1]-q[1]);s+=E(cx,cy+6,r*1.1,r*.82,d);for(const[x,y]of pts){const t=(y-(cy-r))/(2*r);s+=C(x,y,7+R()*6,t<.45?(R()<.6?l:c):(R()<.5?c:d))}
+   for(let i=0;i<40;i++){const an=R()*Math.PI*2,rr=r*(.9+R()*.15);const x=cx+Math.cos(an)*rr*1.12,y=cy+Math.sin(an)*rr*.86;s+=L(x,y,x+Math.cos(an)*8,y+Math.sin(an)*6,R()<.5?l:c,2.4)}return s}
+  for(let k=0;k<7;k++){const y=206-k*24,w=(80-k*10);s+=`<path d="M${150-w} ${y}Q150 ${y-46} ${150+w} ${y}Q150 ${y-14} ${150-w} ${y}Z" fill="${k%2?c:d}"/>`}return s};
+ K.juniper=(R,a)=>{let s='';const c=a.c||'#6f9aa8',d=mix(c,'#13302c',.4),l=mix(c,'#eef6f4',.4);
+  for(let i=0;i<16;i++){const side=i%2?1:-1,ang=(side>0?0:180)+(R()-.5)*56-side*10,len=70+R()*65;let x=150+(R()-.5)*16,y=204-R()*10;
+   for(let j=0;j<16;j++){const t=j/15,rad=(ang+Math.sin(t*3+i)*9)*Math.PI/180;x+=Math.cos(rad)*len/16;y+=Math.sin(rad)*len/16*.5+.5;s+=E(x,y,13*(1-t*.5),7*(1-t*.35),j%3?c:(j%2?d:l),ang)}}
+  return s};
+ K.pine=(R,a)=>{let s='';const c=a.c||'#3f7a45',d=mix(c,'#0d2616',.5),l=mix(c,'#d7ec9a',.45);const P=[];
+  for(let i=0;i<28;i++){const an=Math.PI+R()*Math.PI,rr=Math.sqrt(R());P.push([150+Math.cos(an)*rr*82,202+Math.sin(an)*rr*96,13+R()*9])}
+  P.sort((p,q)=>p[1]-q[1]);s+=E(150,170,86,52,d);
+  for(const[x,y,r]of P){s+=C(x,y,r,d);s+=C(x,y,r*.85,c);for(let k=0;k<12;k++){const an=k/12*Math.PI*2+R()*.3;s+=L(x+Math.cos(an)*r*.4,y+Math.sin(an)*r*.4,x+Math.cos(an)*r*1.05,y+Math.sin(an)*r*.95,k%2?c:mix(c,l,.5),2.6)}
+   if(y<170&&R()<.7)s+=E(x+(R()-.5)*6,y-r*.9,3.4,8,l)}return s};
+ K.tree=(R,a)=>{let s='';const c=a.c||'#d9473a';s+=Q(150,210,146,160,151,118,'#6a4a33',8);
+  for(const[dx,dy]of[[-34,-26],[30,-30],[-14,-44],[18,-12]])s+=Q(151,130,151+dx*.4,128+dy*.3,151+dx,128+dy,'#6a4a33',4);
+  const P=[];for(let i=0;i<30;i++){const an=R()*Math.PI*2,rr=Math.sqrt(R());P.push([150+Math.cos(an)*rr*72,96+Math.sin(an)*rr*52,16+R()*14])}
+  P.sort((p,q)=>p[1]-q[1]);s+=E(150,98,80,58,G[0]);for(const[x,y,r]of P)s+=C(x,y,r,y<84?(R()<.5?G[3]:G[2]):(R()<.5?G[2]:G[1]));
+  for(let i=0;i<16;i++){const an=R()*Math.PI*2,rr=Math.sqrt(R())*60;s+=leaf(150+Math.cos(an)*rr*1.1,90+Math.sin(an)*rr*.8,14,7,R()*360,R()<.5?G[4]:G[3])}
+  const n=a.small?13:9,fr=a.small?5:8.5;for(let i=0;i<n;i++){const an=R()*Math.PI*2,rr=24+R()*40,x=150+Math.cos(an)*rr*1.1,y=104+Math.sin(an)*rr*.62;
+   if(a.shape==='pear'){s+=E(x,y+3,fr*.85,fr*1.2,c)+C(x,y-4,fr*.6,c)}else s+=C(x,y,fr,c);if(a.small)s+=L(x,y-fr,x+2,y-fr-6,'#3b5a2a',1.4);s+=C(x-fr*.35,y-fr*.35,fr*.28,'#ffffff',.45)}return s};
+ K.berry=(R,a)=>{let s='';const c=a.c||'#4a5fa8';for(let i=0;i<7;i++){const x2=150+(i-3)*24+(R()-.5)*10,y2=96+R()*40;s+=Q(150,208,150+(x2-150)*.3,170,x2,y2,'#6b5136',3)}
+  const P=[];for(let i=0;i<120;i++){const an=Math.PI+R()*Math.PI,rr=Math.sqrt(R());P.push([150+Math.cos(an)*rr*86,200+Math.sin(an)*rr*104])}
+  P.sort((p,q)=>p[1]-q[1]);for(const[x,y]of P)s+=leaf(x,y,22+R()*8,13+R()*4,R()*360,G[Math.floor(R()*4)]);
+  for(let i=0;i<8;i++){const an=Math.PI+.25+R()*(Math.PI-.5),rr=30+R()*55,x=150+Math.cos(an)*rr,y=196+Math.sin(an)*rr*1.05;for(let k=0;k<4;k++){const bx=x+(R()-.5)*14,by=y+k*5+(R()-.5)*5;s+=C(bx,by,5.2,c)+C(bx-1.6,by-1.6,1.4,'#ffffff',.5)}}return s};
+ K.cane=(R,a)=>{let s='';const c=a.c||'#c8213f';for(let i=0;i<6;i++){const x2=150+(i-2.5)*30+(R()-.5)*14,y2=40+R()*50;s+=Q(150+(i-2.5)*5,208,150+(i-2.5)*10,120,x2,y2,'#7d5a3a',3.4);
+   for(let k=1;k<6;k++){const t=k/6,x=150+(i-2.5)*5+(x2-150-(i-2.5)*5)*t*t,y=208+(y2-208)*t;const side=k%2?1:-1;for(let m=-1;m<=1;m++)s+=leaf(x,y,16,9,side*55+m*30,G[1+((k+m+3)%3)]);
+    if(k>2&&R()<.7)s+=E(x+side*8,y+12,5.5,7,c)+C(x+side*8-1.5,y+10,1.3,'#ffffff',.5)}}return s};
+ const bloom=(x,y,r,c,R)=>{let s=C(x,y,r,mix(c,'#ffffff',.25));for(let k=0;k<7;k++){const an=k/7*Math.PI*2+R();s+=E(x+Math.cos(an)*r*.55,y+Math.sin(an)*r*.5,r*.55,r*.42,mix(c,'#ffffff',.12),an*57)}
+  s+=C(x,y,r*.62,c)+C(x,y,r*.36,mix(c,'#3a0a14',.18))+`<path d="M${f(x-r*.2)} ${f(y)}q${f(r*.2)} ${f(-r*.25)} ${f(r*.4)} 0" stroke="${mix(c,'#ffffff',.4)}" stroke-width="1.6" fill="none"/>`;return s};
+ K.rose=(R,a)=>{let s='';const c=a.c||'#e86f97';
+  if(a.climb){s+=L(96,214,96,34,'#8b6b4a',5)+L(204,214,204,34,'#8b6b4a',5);for(let y=50;y<200;y+=30)s+=L(96,y,204,y,'#8b6b4a',2.2);
+   for(let i=0;i<4;i++)s+=Q(150,208,90+i*40,150,104+i*30,40+R()*20,G[1],3);
+   for(let i=0;i<60;i++)s+=leaf(100+R()*100,40+R()*170,15,8,R()*360,G[1+Math.floor(R()*3)]);for(let i=0;i<11;i++)s+=bloom(100+R()*100,44+R()*150,11+R()*4,c,R);return s}
+  for(let i=0;i<6;i++)s+=Q(150,208,150+(i-2.5)*8,160,150+(i-2.5)*26,96+R()*30,G[0],3);
+  for(let i=0;i<100;i++){const an=Math.PI+R()*Math.PI,rr=Math.sqrt(R());s+=leaf(150+Math.cos(an)*rr*84,200+Math.sin(an)*rr*104,19,12,R()*360,G[Math.floor(R()*3)])}
+  for(let i=0;i<6;i++){const an=Math.PI+.3+R()*(Math.PI-.6),rr=55+R()*40;s+=bloom(150+Math.cos(an)*rr,196+Math.sin(an)*rr*1.05,14+R()*5,c,R)}return s};
+ K.hydrangea=(R,a)=>{let s='';const c=a.c||'#f3d9dc',c2=a.c2||'#d9677f';
+  for(let i=0;i<34;i++){const an=Math.PI+R()*Math.PI,rr=Math.sqrt(R());s+=leaf(150+Math.cos(an)*rr*86,206+Math.sin(an)*rr*86,30,18,R()*360,G[1+Math.floor(R()*3)])}
+  const heads=a.ball?6:7;for(let i=0;i<heads;i++){const an=Math.PI+.25+i/(heads-1)*(Math.PI-.5),rr=62+R()*26,x=150+Math.cos(an)*rr*1.05,y=188+Math.sin(an)*rr*1.1;
+   if(a.ball){for(let k=0;k<34;k++){const b=R()*Math.PI*2,r2=Math.sqrt(R())*24;s+=C(x+Math.cos(b)*r2,y+Math.sin(b)*r2*.9,5.2,R()<.5?c:c2)}}
+   else{for(let k=0;k<30;k++){const t=R(),yy=y+18-t*52,ww=(1-t)*17+3;s+=C(x+(R()-.5)*2*ww,yy,4.6,t>.55?c:(R()<.65?c2:c))}}}return s};
+ K.spirea=(R,a)=>{let s='';const c=a.c||'#e9a53a',c2=a.c2||'#e07aa8';const P=[];
+  for(let i=0;i<210;i++){const an=Math.PI+R()*Math.PI,rr=Math.sqrt(R());P.push([150+Math.cos(an)*rr*96,210+Math.sin(an)*rr*92])}
+  P.sort((p,q)=>p[1]-q[1]);for(const[x,y]of P)s+=leaf(x,y,18,11,R()*360,y<170?mix(c,'#fff4b0',R()*.4):mix(c,'#a8401c',R()*.45));
+  for(let i=0;i<11;i++){const an=Math.PI+.2+R()*(Math.PI-.4),rr=50+R()*44,x=150+Math.cos(an)*rr,y=206+Math.sin(an)*rr*.95;for(let k=0;k<14;k++)s+=C(x+(R()-.5)*20,y+(R()-.5)*7,3.4,k%3?c2:mix(c2,'#ffffff',.35))}return s};
+ K.lilac=(R,a)=>{let s='';const c=a.c||'#c9a7d6',c2=a.c2||'#8e5fa8';for(let i=0;i<5;i++)s+=Q(150,208,150+(i-2)*10,150,150+(i-2)*34,70+R()*20,'#6b5136',3.4);
+  for(let i=0;i<85;i++){const an=Math.PI+R()*Math.PI,rr=Math.sqrt(R());s+=leaf(150+Math.cos(an)*rr*92,206+Math.sin(an)*rr*120,26,20,R()*360,G[Math.floor(R()*4)])}
+  for(let i=0;i<7;i++){const an=Math.PI+.3+i/6*(Math.PI-.6),rr=70+R()*30,x=150+Math.cos(an)*rr,y=200+Math.sin(an)*rr*1.15;
+   for(let k=0;k<38;k++){const t=R(),yy=y+14-t*46,ww=(1-t)*14+2;s+=C(x+(R()-.5)*2*ww,yy,4,R()<.35?c2:c)}}return s};
+ K.lavender=(R,a)=>{let s='';const c=a.c||'#6a4fb0';for(let i=0;i<40;i++){const x=150+(R()-.5)*90;s+=L(150+(x-150)*.3,208,x,186+R()*10,'#8aa58a',2)}
+  for(let i=0;i<26;i++){const x=150+(R()-.5)*120,y=58+R()*60,lx=150+(x-150)*.25;s+=Q(lx,206,lx+(x-lx)*.2,150,x,y,'#7f9a72',2);
+   for(let k=0;k<7;k++)s+=E(x+(k%2?1.5:-1.5),y+k*4.4,3,4.2,k<2?mix(c,'#ffffff',.2):c)}return s};
+ K.hosta=(R,a)=>{let s='';const c=a.c||'#5f8f8a',c2=a.c2||'#cfd37a';const n=11;
+  for(let i=0;i<n;i++){const ang=-80+i/(n-1)*160+(R()-.5)*10,len=96+R()*24,wd=56+R()*12,y=206;
+   s+=`<path d="M0 0C${f(wd*.7)} ${f(-len*.25)} ${f(wd*.55)} ${f(-len*.8)} 0 ${f(-len)}C${f(-wd*.55)} ${f(-len*.8)} ${f(-wd*.7)} ${f(-len*.25)} 0 0Z" transform="translate(150 ${y}) rotate(${f(ang)})" fill="${c2}"/>`+
+    `<path d="M0 -4C${f(wd*.55)} ${f(-len*.27)} ${f(wd*.4)} ${f(-len*.76)} 0 ${f(-len*.92)}C${f(-wd*.4)} ${f(-len*.76)} ${f(-wd*.55)} ${f(-len*.27)} 0 -4Z" transform="translate(150 ${y}) rotate(${f(ang)})" fill="${i%2?c:mix(c,'#0f2a28',.15)}"/>`+
+    `<path d="M0 -6L0 ${f(-len*.85)}" transform="translate(150 ${y}) rotate(${f(ang)})" stroke="${mix(c,'#ffffff',.3)}" stroke-width="1.4"/>`}return s};
+ K.peony=(R,a)=>{let s='';const c=a.c||'#f2a7bd';for(let i=0;i<80;i++){const an=Math.PI+R()*Math.PI,rr=Math.sqrt(R());s+=leaf(150+Math.cos(an)*rr*92,206+Math.sin(an)*rr*104,28,12,R()*360,G[Math.floor(R()*3)])}
+  for(let i=0;i<4;i++){const x=96+i*36+(R()-.5)*10,y=92+R()*40,r=24+R()*5;s+=Q(150,206,(150+x)/2,170,x,y+r*.6,G[1],2.4);
+   for(let k=0;k<12;k++){const an=k/12*Math.PI*2;s+=E(x+Math.cos(an)*r*.62,y+Math.sin(an)*r*.55,r*.48,r*.36,mix(c,'#ffffff',.3),an*57)}
+   for(let k=0;k<9;k++){const an=k/9*Math.PI*2+.3;s+=E(x+Math.cos(an)*r*.32,y+Math.sin(an)*r*.3,r*.34,r*.27,c,an*57)}s+=C(x,y,r*.3,mix(c,'#c0466c',.25))}return s};
+ const cache=new Map();
+ function svg(p){const a=p&&p.art&&typeof p.art==='object'?p.art:{},k=K[a.k]?a.k:'berry',key=(p.slug||p.name||'x')+JSON.stringify(a);if(cache.has(key))return cache.get(key);
+  const R=rng(key),small=k==='juniper'||k==='lavender'||k==='hosta'||k==='spirea';let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">`;
+  s+=pot(R,small)+K[k](R,a)+'</svg>';const url='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(s);cache.set(key,url);return url}
+ return{svg,kinds:Object.keys(K)};
+})();
+
+</script>
+<script>
+'use strict';
+/* =================== основа =================== */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rub=n=>Number(n||0).toLocaleString('ru-RU')+' ₽';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const SEED=JSON.parse($('#seed').textContent);
+const LIGHT={sun:['Солнце','i-sun'],part:['Полутень','i-part'],shade:['Тень','i-shade']};
+const STATUS={new:'Новый',confirmed:'Подтверждён',ready:'Собран, ждёт получения',done:'Выполнен',cancelled:'Отменён'};
+const ic=id=>`<svg class="i" aria-hidden="true"><use href="#${id}"/></svg>`;
+const mem={};
+const store={get(k,d){try{const v=localStorage.getItem(k);if(v!=null)return JSON.parse(v)}catch(e){}return k in mem?mem[k]:d},
+ set(k,v){mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+const PREVIEW=location.protocol==='file:'||/claude|localhost|127\.0\.0\.1/i.test(location.hostname);
+const S={mode:'',settings:{},cats:[],products:[],me:null,testAdmin:false,cart:[],step:'list',f:{cat:0,light:new Set(),stock:false,hit:false,q:'',sort:'pop'}};
+const byId=id=>S.products.find(p=>p.id===id);
+const catOf=p=>S.cats.find(c=>c.id===p.category_id)||{name:'Без категории',color:'#7d9188'};
+const isArt=p=>!(p.images&&p.images.length);
+const img=p=>isArt(p)?Art.svg(p):p.images[0];
+const priceOf=(p,v)=>p.variants&&p.variants.length?(p.variants[v]||p.variants[0]).price:p.price;
+const varOf=(p,v)=>p.variants&&p.variants.length?(p.variants[v]||p.variants[0]).label:'';
+const err=(m,status=400,field)=>Object.assign(new Error(m),{status,field});
+const fmtDate=t=>new Date(t*1000).toLocaleString('ru-RU',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
+const digits=s=>String(s||'').replace(/\D/g,'');
+let toastT;
+document.addEventListener('input',e=>{const f=e.target.closest&&e.target.closest('.fld.bad');if(f)f.classList.remove('bad')});
+function toast(m,bad){const t=$('#toast');t.textContent=m;t.className=bad?'on err':'on';clearTimeout(toastT);toastT=setTimeout(()=>t.className=bad?'err':'',bad?4200:2400)}
+
+/* =================== проверки, общие для сервера и демо =================== */
+function checkOrder(o){
+ if(String(o.name||'').trim().length<2)throw err('Укажите имя — так мы будем знать, к кому обращаться.',400,'name');
+ if(digits(o.phone).length<10)throw err('Укажите телефон полностью, например +7 900 000-00-00.',400,'phone');
+ if(o.email&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(o.email))throw err('Проверьте адрес почты или оставьте поле пустым.',400,'email');
+ if(o.delivery==='delivery'&&String(o.address||'').trim().length<5)throw err('Укажите адрес доставки.',400,'address');
+ if(!o.items||!o.items.length)throw err('Корзина пуста.')}
+function cleanProductDraft(p){
+ const name=String(p.name||'').trim();if(name.length<2)throw err('Укажите название растения.',400,'name');
+ const variants=[];for(const v of p.variants||[]){const label=String(v.label||'').trim(),price=Math.round(+v.price||0);if(!label&&!price)continue;
+  if(!label)throw err('У каждого размера нужно название, например «C3, 60–80 см».',400,'variants');if(price<=0)throw err(`Укажите цену для размера «${label}».`,400,'variants');variants.push({label,price})}
+ const price=variants.length?Math.min(...variants.map(v=>v.price)):Math.round(+p.price||0);if(price<=0)throw err('Укажите цену.',400,'price');
+ return{...p,name,variants,price,old_price:Math.max(0,Math.round(+p.old_price||0))}}
+
+/* =================== демо-режим для предпросмотра (данные в этом браузере) =================== */
+const Demo=(()=>{
+ const K='kp_demo_v1';let D=null;
+ const clone=o=>JSON.parse(JSON.stringify(o));
+ function load(){D=store.get(K,null);if(!D||D.v!==1)D={v:1,settings:clone(SEED.settings),categories:clone(SEED.categories),products:clone(SEED.products),users:[],orders:[],sid:0,seq:{u:0,o:0,p:SEED.products.length+100,c:SEED.categories.length+100}}}
+ function save(){if(!store.set(K,D))throw err('Браузер не даёт сохранить больше данных в демо-режиме. Удалите лишние фото.',507)}
+ const me=()=>D.users.find(u=>u.id===D.sid)||null;
+ const pub=u=>u?{id:u.id,login:u.login,name:u.name,phone:u.phone,role:u.role,admin:true}:null;
+ const need=()=>{const u=me();if(!u)throw err('Войдите в аккаунт.',401);return u};
+ const now=()=>Math.floor(Date.now()/1000);
+ async function h(s){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('kp-demo:'+s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return'plain:'+s}}
+ const slugify=s=>{const m={а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ё:'e',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'h',ц:'c',ч:'ch',ш:'sh',щ:'sch',ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya'};
+  return(String(s).toLowerCase().split('').map(c=>m[c]??c).join('').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'rastenie').slice(0,120)};
+ const uniq=(list,base,id=0)=>{let s=base,i=2;while(list.some(x=>x.slug===s&&x.id!==id))s=base+'-'+i++;return s};
+ const cats=()=>clone(D.categories.slice().sort((a,b)=>a.sort-b.sort||a.id-b.id));
+ async function call(a,o={}){
+  if(!D)load();const b=o.json||{};
+  switch(a){
+  case'boot':return{ok:true,mode:'demo',settings:clone(D.settings),categories:cats(),products:clone(D.products.filter(p=>p.active)),me:pub(me()),test_admin:true};
+  case'register':{const login=String(b.login||'').trim().toLowerCase(),pw=String(b.password||'');
+   if(!/^[a-z0-9._@+-]{3,64}$/.test(login))throw err('Логин — от 3 символов: латинские буквы, цифры, точка, дефис или почта.',400,'login');
+   if(pw.length<8)throw err('Пароль — не короче 8 символов.',400,'password');
+   if(D.users.some(u=>u.login===login))throw err('Такой логин уже занят. Придумайте другой или войдите.',409,'login');
+   const u={id:++D.seq.u,login,name:String(b.name||'').trim().slice(0,120),phone:String(b.phone||'').trim().slice(0,40),pass:await h(pw),role:'customer',created:now()};
+   D.users.push(u);D.sid=u.id;save();return{ok:true,me:pub(u)}}
+  case'login':{const u=D.users.find(x=>x.login===String(b.login||'').trim().toLowerCase());
+   if(!u||u.pass!==await h(String(b.password||'')))throw err('Неверный логин или пароль.',401);D.sid=u.id;save();return{ok:true,me:pub(u)}}
+  case'logout':D.sid=0;save();return{ok:true};
+  case'profile':{const u=need();u.name=String(b.name||'').trim().slice(0,120);u.phone=String(b.phone||'').trim().slice(0,40);save();return{ok:true,me:pub(u)}}
+  case'password':{const u=need();if(u.pass!==await h(String(b.old||'')))throw err('Текущий пароль указан неверно.',400,'old');
+   if(String(b.new||'').length<8)throw err('Новый пароль — не короче 8 символов.',400,'new');u.pass=await h(String(b.new));save();return{ok:true}}
+  case'myorders':{const u=need();return{ok:true,orders:clone(D.orders.filter(x=>x.user_id===u.id))}}
+  case'order':{checkOrder(b);const items=[];let total=0;
+   for(const l of b.items){const p=D.products.find(x=>x.id===+l.id&&x.active);if(!p)throw Object.assign(err('Одного из растений больше нет в каталоге. Обновите страницу и проверьте корзину.',409),{product:+l.id});
+    if(!p.in_stock)throw Object.assign(err(`${p.name} — сейчас нет в наличии. Уберите это растение из корзины.`,409),{product:p.id});
+    const qty=Math.max(1,Math.min(999,+l.qty||1)),price=priceOf(p,+l.v||0);items.push({product_id:p.id,name:p.name,variant:varOf(p,+l.v||0),price,qty});total+=price*qty}
+   const u=me(),t=now(),ord={id:++D.seq.o,user_id:u?u.id:null,name:b.name.trim(),phone:b.phone.trim(),email:(b.email||'').trim(),delivery:b.delivery==='delivery'?'delivery':'pickup',
+    address:b.delivery==='delivery'?b.address.trim():'',comment:(b.comment||'').trim(),total,status:'new',created:t,updated:t,items};
+   D.orders.unshift(ord);save();return{ok:true,order:{id:ord.id,total}}}
+  case'adm_products':need();return{ok:true,products:clone(D.products),categories:cats()};
+  case'adm_product_save':{need();const p=cleanProductDraft(b),id=+b.id||0,t=now();let cur=id?D.products.find(x=>x.id===id):null;if(id&&!cur)throw err('Это растение уже удалено.',404);
+   const data={name:p.name,latin:String(p.latin||'').trim(),category_id:p.category_id?+p.category_id:null,price:p.price,old_price:p.old_price,variants:p.variants,specs:p.specs||{},description:String(p.description||''),images:(p.images||[]).slice(0,12),in_stock:p.in_stock?1:0,active:p.active?1:0,hit:p.hit?1:0,updated:t};
+   if(cur)Object.assign(cur,data);else{cur={id:++D.seq.p,slug:uniq(D.products,slugify(p.name)),art:{},sort:D.products.length,...data};D.products.push(cur)}save();return{ok:true,product:clone(cur)}}
+  case'adm_product_delete':need();D.products=D.products.filter(x=>x.id!==+b.id);save();return{ok:true};
+  case'adm_upload':{need();const f=o.body&&o.body.get('photo');if(!f)throw err('Фото не загрузилось. Попробуйте ещё раз.');
+   const url=await new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=()=>rej(err('Фото не загрузилось.'));r.readAsDataURL(f)});return{ok:true,path:url}}
+  case'adm_category_save':{need();const name=String(b.name||'').trim();if(name.length<2)throw err('Укажите название категории.');const color=/^#[0-9a-f]{6}$/i.test(b.color||'')?b.color:'#2e6a4e';
+   const c=D.categories.find(x=>x.id===+b.id);if(c)Object.assign(c,{name,color});else D.categories.push({id:++D.seq.c,name,slug:uniq(D.categories,slugify(name)),color,sort:D.categories.length});save();return{ok:true,categories:cats()}}
+  case'adm_category_delete':{need();const n=D.products.filter(p=>p.category_id===+b.id).length;if(n)throw err(`В этой категории есть растения (${n}). Перенесите их в другую категорию или удалите, затем удаляйте категорию.`,409);
+   D.categories=D.categories.filter(c=>c.id!==+b.id);save();return{ok:true,categories:cats()}}
+  case'adm_category_order':{need();(b.ids||[]).forEach((id,i)=>{const c=D.categories.find(x=>x.id===+id);if(c)c.sort=i});save();return{ok:true,categories:cats()}}
+  case'adm_orders':need();return{ok:true,orders:clone(D.orders)};
+  case'adm_order_status':{need();const x=D.orders.find(q=>q.id===+b.id);if(x){x.status=b.status;x.updated=now()}save();return{ok:true}}
+  case'adm_users':need();return{ok:true,test_admin:true,users:D.users.slice().reverse().map(u=>({id:u.id,login:u.login,name:u.name,phone:u.phone,role:u.role,created:u.created,orders:D.orders.filter(q=>q.user_id===u.id).length}))};
+  case'adm_user_role':{need();const u=D.users.find(x=>x.id===+b.id);if(u)u.role=b.role==='admin'?'admin':'customer';save();return{ok:true}}
+  case'adm_settings':need();return{ok:true,settings:clone(D.settings)};
+  case'adm_settings_save':{need();const s=b.settings||{};for(const k of Object.keys(SEED.settings))if(k in s)D.settings[k]=String(s[k]).slice(0,2000);save();return{ok:true,settings:clone(D.settings)}}
+  }
+  throw err('Неизвестное действие.',404)}
+ return{call}})();
+
+/* =================== связь с сервером =================== */
+async function api(a,o={}){
+ if(S.mode==='demo')return Demo.call(a,o);
+ if(S.mode==='down')throw err('Сайт сейчас не может принять запрос. Позвоните нам — оформим по телефону.',503);
+ const isPost=o.json!==undefined||o.body!==undefined;let r;
+ try{r=await fetch('api/index.php?a='+a,{method:isPost?'POST':'GET',credentials:'same-origin',cache:'no-store',
+  headers:isPost?{'X-KP':'1',...(o.json!==undefined?{'Content-Type':'application/json'}:{})}:{},body:o.json!==undefined?JSON.stringify(o.json):o.body})}
+ catch(e){throw err('Нет связи с сервером. Проверьте интернет и попробуйте ещё раз.',0)}
+ let j=null;try{j=await r.json()}catch(e){}
+ if(!j)throw err('Сервер ответил с ошибкой ('+r.status+'). Попробуйте ещё раз.',r.status);
+ if(!j.ok)throw Object.assign(err(j.error||'Ошибка',r.status,j.field),{product:j.product});
+ return j}
+
+/* =================== запуск =================== */
+async function boot(){
+ let j=null,down='';
+ if(location.protocol!=='file:'){try{const r=await fetch('api/index.php?a=boot',{cache:'no-store',credentials:'same-origin'});let t=null;try{t=await r.json()}catch(e){}
+  if(t&&t.ok&&t.mode==='server')j=t;else if(t&&t.error)down=t.error;else if(!PREVIEW)down='Сервер сайта не отвечает: проверьте, что на хостинге включён PHP и загружена папка api.'}
+  catch(e){if(!PREVIEW)down='Нет связи с сервером сайта.'}}
+ if(j)S.mode='server';
+ else if(down){S.mode='down';j={settings:SEED.settings,categories:SEED.categories,products:SEED.products.filter(p=>p.active),me:null};console.warn('Сайт работает без сервера:',down);S.downMsg=down}
+ else{S.mode='demo';j=await Demo.call('boot')}
+ Object.assign(S,{settings:j.settings||{},cats:j.categories||[],products:j.products||[],me:j.me||null,testAdmin:!!j.test_admin});
+ S.cart=store.get('kp_cart',[]).filter(l=>l&&Number.isInteger(l.id)&&l.qty>0);
+ notice();applySettings();renderRail();renderGrid();updateCartBadge();updateAccUI();Sapling.start();route();
+}
+function notice(){const n=$('#notice');
+ if(S.mode==='demo'&&!store.get('kp_demo_hide',false))n.innerHTML=`<div class="notice">Демо-просмотр: аккаунты, заказы и правки хранятся только в этом браузере. На хостинге сайт работает с базой данных. <button type="button" id="hideNotice">Понятно</button></div>`;
+ else if(S.mode==='down')n.innerHTML=`<div class="notice err">Заказ через сайт временно недоступен — позвоните нам${S.settings.phone?': '+esc(S.settings.phone):''}. <small>(${esc(S.downMsg)})</small></div>`;
+ else n.innerHTML='';
+ const b=$('#hideNotice');if(b)b.onclick=()=>{store.set('kp_demo_hide',true);n.innerHTML=''}}
+async function refreshCatalog(){try{const j=await api('boot');Object.assign(S,{settings:j.settings,cats:j.categories,products:j.products,me:j.me});applySettings();renderRail();renderGrid();updateCartBadge()}catch(e){}}
+
+function applySettings(){const s=S.settings;
+ $$('[data-s]').forEach(el=>{const v=s[el.dataset.s];if(v!=null&&v!=='')el.textContent=v;else if(el.closest('.cline'))el.closest('.cline').hidden=true});
+ $$('.cline').forEach(c=>{const sp=c.querySelector('[data-s]');if(sp)c.hidden=!s[sp.dataset.s]});
+ document.title=(s.name||'Питомник')+' — '+(s.tagline||'питомник растений');
+ const m=$('#mapLink');if(/^https:\/\//i.test(s.map_url||'')){m.href=s.map_url;m.hidden=false}else m.hidden=true;
+ const L=[];if(s.phone)L.push(`<p class="cline">${ic('i-phone')}<a href="tel:+${digits(s.phone).replace(/^8(?=\d{10}$)/,'7')}">${esc(s.phone)}</a></p>`);
+ if(/^https:\/\//i.test(s.telegram||''))L.push(`<p class="cline">${ic('i-chat')}<a href="${esc(s.telegram)}" target="_blank" rel="noopener">Написать в Telegram</a></p>`);
+ if(/^https:\/\//i.test(s.whatsapp||''))L.push(`<p class="cline">${ic('i-chat')}<a href="${esc(s.whatsapp)}" target="_blank" rel="noopener">Написать в WhatsApp</a></p>`);
+ if(s.email)L.push(`<p class="cline">${ic('i-mail')}<a href="mailto:${esc(s.email)}">${esc(s.email)}</a></p>`);
+ $('#contactLines').innerHTML=L.join('');
+ const n=S.products.filter(p=>p.in_stock).length,st=$('#instock');
+ if(n){st.hidden=false;st.querySelector('span').textContent=`Сейчас в наличии ${n} ${plural(n,'растение','растения','растений')}`}else st.hidden=true;
+ $('#yr').textContent=new Date().getFullYear()}
+const plural=(n,a,b,c)=>{const m=n%10,h=n%100;return m===1&&h!==11?a:m>=2&&m<=4&&(h<10||h>=20)?b:c};
+
+/* =================== растущий саженец на первом экране =================== */
+const Sapling=(()=>{
+ const cv=$('#sapling'),cx=cv.getContext('2d');let W=0,H=0,dpr=1,nodes=[],t0=0,raf=0,vis=true,wind=0,windT=0,started=false,done=false;
+ const R=(()=>{let s=20261210;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}})();
+ const GREENS=['#2f6b3f','#3a7d45','#4b9150','#5aa04f'],YOUNG=['#9fd24a','#cdee5c','#b7e05a'];
+ function build(){nodes=[];
+  (function grow(parent,rel,len,w,depth,start){const dur=.42+len*.9,n={parent,rel,len,w,depth,start,dur,phase:R()*6.28,leaves:[]};nodes.push(n);const id=nodes.length-1;
+   if(depth>=2){const k=depth>=4?4:2;for(let i=0;i<k;i++)n.leaves.push({t:.3+.7*(i+R()*.5)/k,side:i%2?1:-1,s:.014+R()*.009,a:.5+R()*.7,c:depth>=4&&R()<.45?YOUNG[Math.floor(R()*3)]:GREENS[Math.floor(R()*4)],d:.3+R()*.3})}
+   if(depth>=5){for(let i=0;i<4;i++)n.leaves.push({t:1,side:i%2?1:-1,s:.016+R()*.008,a:-.6+i*.4+(R()-.5)*.3,c:YOUNG[Math.floor(R()*3)],d:.3+R()*.3});return}
+   const kids=depth===0?3:(R()<.35?3:2);
+   for(let i=0;i<kids;i++){const sp=depth===0?.5:.36+R()*.16,a=(kids===2?(i?1:-1)*sp*(.7+R()*.5):(i-1)*sp)+(R()-.5)*.16;
+    grow(id,a,len*(depth===0?.66:.74+R()*.1),w*.68,depth+1,start+dur*.82)}
+  })(-1,0,.27,.026,0,.1)}
+ function size(){const r=cv.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
+ const ease=x=>x<=0?0:x>=1?1:1-Math.pow(1-x,3);
+ function frame(now){raf=0;if(!W)size();if(W<40||H<40)return;const t=RM?99:(now-t0)/1000;wind+=(windT-wind)*.04;
+  const S0=Math.min(W*.92,H),ox=W/2,potTop=H*.84,potH=H*.12,pw=S0*.28;
+  cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
+  cx.fillStyle='rgba(18,53,43,.12)';cx.beginPath();cx.ellipse(ox,potTop+potH+4,pw*.72,8,0,0,7);cx.fill();
+  const P=[];let all=true;
+  for(let i=0;i<nodes.length;i++){const n=nodes[i],g=ease((t-n.start)/n.dur);if(g<1)all=false;
+   const sway=RM?0:Math.sin(t*1.15+n.phase)*.022*n.depth+wind*.05*n.depth+Math.sin(t*.6)*.01*n.depth;
+   let x0,y0,ang;if(n.parent<0){x0=ox;y0=potTop+2;ang=-Math.PI/2+sway*.3}else{const p=P[n.parent];x0=p.x1;y0=p.y1;ang=p.ang+n.rel+sway}
+   const L=n.len*S0*g,x1=x0+Math.cos(ang)*L,y1=y0+Math.sin(ang)*L;P.push({x0,y0,x1,y1,ang,g});
+   if(g>0){cx.strokeStyle=n.depth<2?'#6a4a33':n.depth<4?'#7d5a3c':'#6f8f45';cx.lineCap='round';cx.lineWidth=Math.max(1.2,n.w*S0*(1-g*.25));cx.beginPath();cx.moveTo(x0,y0);cx.lineTo(x1,y1);cx.stroke()}}
+  for(let i=0;i<nodes.length;i++){const n=nodes[i],p=P[i];if(!n.leaves.length||p.g<=0)continue;
+   for(const l of n.leaves){if(p.g<l.t)continue;const lt=RM?1:ease((t-(n.start+n.dur*l.t))/l.d);if(lt<=0){all=false;continue}if(lt<1)all=false;
+    const x=p.x0+(p.x1-p.x0)*l.t,y=p.y0+(p.y1-p.y0)*l.t,s=l.s*S0*lt,a=p.ang+l.side*l.a+(RM?0:Math.sin(t*2.1+l.a*9)*.06);
+    cx.save();cx.translate(x,y);cx.rotate(a);cx.fillStyle=l.c;cx.beginPath();cx.moveTo(0,0);cx.quadraticCurveTo(s*1.1,-s*.7,s*2.6,0);cx.quadraticCurveTo(s*1.1,s*.7,0,0);cx.fill();
+    cx.strokeStyle='rgba(255,255,255,.25)';cx.lineWidth=.8;cx.beginPath();cx.moveTo(s*.2,0);cx.lineTo(s*2.2,0);cx.stroke();cx.restore()}}
+  // горшок-контейнер
+  const wt=pw,wb=pw*.78;cx.fillStyle='#2b302d';cx.beginPath();cx.moveTo(ox-wt/2,potTop);cx.lineTo(ox+wt/2,potTop);cx.lineTo(ox+wb/2,potTop+potH);cx.lineTo(ox-wb/2,potTop+potH);cx.closePath();cx.fill();
+  cx.fillStyle='#454c47';cx.beginPath();cx.moveTo(ox-wt/2+wt*.07,potTop+potH*.14);cx.lineTo(ox-wt/2+wt*.13,potTop+potH*.14);cx.lineTo(ox-wb/2+wb*.14,potTop+potH*.9);cx.lineTo(ox-wb/2+wb*.07,potTop+potH*.9);cx.closePath();cx.fill();
+  cx.fillStyle='#4b3a2b';cx.beginPath();cx.ellipse(ox,potTop-2,wt/2-3,Math.max(4,potH*.1),0,0,7);cx.fill();
+  cx.fillStyle='#3a403c';cx.beginPath();cx.roundRect?cx.roundRect(ox-wt/2-5,potTop-2,wt+10,Math.max(9,potH*.16),4):cx.rect(ox-wt/2-5,potTop-2,wt+10,Math.max(9,potH*.16));cx.fill();
+  if(all)done=true;
+  if(!RM&&vis&&!document.hidden)raf=requestAnimationFrame(frame)}
+ function kick(){if(!raf&&started)raf=requestAnimationFrame(frame)}
+ function start(){if(started)return;started=true;build();size();t0=performance.now();
+  new ResizeObserver(()=>{size();kick()}).observe(cv);
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)kick()}).observe(cv);
+  document.addEventListener('visibilitychange',kick);
+  $('.hero').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();windT=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/(r.width/2)))*.9});
+  $('.hero').addEventListener('pointerleave',()=>windT=0);kick()}
+ return{start}})();
+
+/* =================== каталог =================== */
+function renderRail(){const counts={};for(const p of S.products)counts[p.category_id]=(counts[p.category_id]||0)+1;
+ if(S.f.cat&&!S.cats.some(c=>c.id===S.f.cat))S.f.cat=0;
+ $('#rail').innerHTML=`<button class="chip" type="button" data-cat="0" aria-pressed="${!S.f.cat}">Все растения <span class="n">${S.products.length}</span></button>`+
+  S.cats.filter(c=>counts[c.id]).map(c=>`<button class="chip" type="button" data-cat="${c.id}" style="--cc:${esc(c.color)}" aria-pressed="${S.f.cat===c.id}"><span class="dot"></span>${esc(c.name)} <span class="n">${counts[c.id]}</span></button>`).join('')}
+function filtered(){const f=S.f,q=f.q.trim().toLowerCase();let L=S.products.slice();
+ if(f.cat)L=L.filter(p=>p.category_id===f.cat);
+ if(f.light.size)L=L.filter(p=>((p.specs&&p.specs.light)||[]).some(x=>f.light.has(x)));
+ if(f.stock)L=L.filter(p=>p.in_stock);if(f.hit)L=L.filter(p=>p.hit);
+ if(q){const words=q.split(/\s+/);L=L.filter(p=>{const t=(p.name+' '+p.latin+' '+catOf(p).name+' '+p.description).toLowerCase().replace(/ё/g,'е');return words.every(w=>t.includes(w.replace(/ё/g,'е')))})}
+ const by={pop:(a,b)=>b.in_stock-a.in_stock||b.hit-a.hit||a.sort-b.sort||a.id-b.id,cheap:(a,b)=>a.price-b.price,exp:(a,b)=>b.price-a.price,name:(a,b)=>a.name.localeCompare(b.name,'ru')};
+ return L.sort(by[f.sort]||by.pop)}
+function cardHTML(p){const c=catOf(p),sp=p.specs||{},art=isArt(p),multi=(p.variants||[]).length>1,href='#/p/'+encodeURIComponent(p.slug||'');
+ const tags=((sp.light)||[]).filter(l=>LIGHT[l]).map(l=>`<li>${ic(LIGHT[l][1])}${LIGHT[l][0]}</li>`);if(sp.frost)tags.push(`<li>${ic('i-frost')}${esc(String(sp.frost).replace(/^до\s*/i,'до '))}</li>`);
+ const flag=!p.in_stock?'<span class="flag out">Ожидается</span>':p.old_price>p.price?'<span class="flag sale">Скидка</span>':p.hit?'<span class="flag">Хит сезона</span>':'';
+ return`<article class="card" style="--cc:${esc(c.color)}" data-id="${p.id}"><div class="card-in">
+<a class="ph" href="${href}" tabindex="-1" aria-hidden="true"><img class="${art?'art':''}" src="${esc(img(p))}" alt="" loading="lazy" decoding="async">${flag}</a>
+<div class="cb"><h3><a href="${href}">${esc(p.name)}</a></h3>${p.latin?`<p class="lat">${esc(p.latin)}</p>`:''}${tags.length?`<ul class="tags">${tags.join('')}</ul>`:''}
+<div class="buy"><span class="pr">${multi?'<small>от </small>':''}${rub(p.price)}${p.old_price>p.price?`<s>${rub(p.old_price)}</s>`:''}</span>
+<button class="add" type="button" data-add="${p.id}"${p.in_stock?'':' disabled'}>${!p.in_stock?'Нет в наличии':multi?'Выбрать':ic('i-bag')+'В корзину'}</button></div></div></div></article>`}
+function renderGrid(){const L=filtered(),g=$('#grid');
+ g.innerHTML=L.length?L.map(cardHTML).join(''):`<div class="empty" style="grid-column:1/-1"><b>Ничего не нашлось</b>Попробуйте другое название или сбросьте фильтры.<br><br><button class="btn sm" type="button" id="resetF">Сбросить фильтры</button></div>`;
+ $('#count').textContent=L.length?`${L.length} ${plural(L.length,'растение','растения','растений')}`:'';
+ const r=$('#resetF');if(r)r.onclick=()=>{S.f={cat:0,light:new Set(),stock:false,hit:false,q:'',sort:S.f.sort};$('#q').value='';$$('#filters .chip').forEach(c=>c.setAttribute('aria-pressed','false'));renderRail();renderGrid()}}
+$('#rail').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;S.f.cat=+b.dataset.cat;$$('#rail .chip').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));renderGrid()});
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));
+ if(b.dataset.light){on?S.f.light.add(b.dataset.light):S.f.light.delete(b.dataset.light)}else if(b.id==='fStock')S.f.stock=on;else if(b.id==='fHit')S.f.hit=on;renderGrid()});
+$('#sort').addEventListener('change',e=>{S.f.sort=e.target.value;renderGrid()});
+let qT;$('#q').addEventListener('input',e=>{clearTimeout(qT);qT=setTimeout(()=>{S.f.q=e.target.value;renderGrid()},120)});
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const p=byId(+b.dataset.add);if(!p)return;
+ if((p.variants||[]).length>1){location.hash='#/p/'+encodeURIComponent(p.slug);return}
+ addToCart(p.id,0,1,b.closest('.card').querySelector('.ph img'));b.classList.add('done');b.innerHTML=ic('i-check')+'В корзине';setTimeout(()=>{b.classList.remove('done');b.innerHTML=ic('i-bag')+'В корзину'},1600)});
+
+/* =================== панели поверх страницы =================== */
+const stack=[];
+function openPanel(el,onClose){const sc=$('#scrim');sc.hidden=false;el.hidden=false;void el.offsetWidth;sc.classList.add('on');el.classList.add('on');
+ document.body.style.overflow='hidden';stack.push({el,onClose,back:document.activeElement});
+ setTimeout(()=>{const f=el.querySelector('[autofocus]')||el.querySelector('.x');f&&f.focus({preventScroll:true})},60)}
+function closePanel(el,silent){const i=stack.findIndex(s=>s.el===el);if(i<0)return;const it=stack.splice(i,1)[0];el.classList.remove('on');
+ if(!stack.length){$('#scrim').classList.remove('on');document.body.style.overflow=''}
+ setTimeout(()=>{if(!el.classList.contains('on'))el.hidden=true;if(!stack.length&&!$('#scrim').classList.contains('on'))$('#scrim').hidden=true},320);
+ if(!silent&&it.onClose)it.onClose();if(it.back&&it.back.focus&&document.contains(it.back))it.back.focus({preventScroll:true})}
+$('#scrim').addEventListener('click',()=>{const t=stack[stack.length-1];t&&closePanel(t.el)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&stack.length)closePanel(stack[stack.length-1].el)});
+addEventListener('scroll',()=>$('#top').classList.toggle('scrolled',scrollY>8),{passive:true});
+
+/* =================== карточка растения =================== */
+let sheetFromApp=false;
+function openProduct(slug){const p=S.products.find(x=>x.slug===slug);const el=$('#sheet');
+ if(!p){toast('Это растение не найдено в каталоге.',1);history.replaceState(null,'',location.pathname+location.search);return}
+ const c=catOf(p),art=isArt(p),imgs=art?[Art.svg(p)]:p.images,V=p.variants||[],sp=p.specs||{};let v=0,q=1;
+ el.style.setProperty('--cc',c.color);
+ const spec=[];if(sp.height)spec.push(['i-height','Высота',sp.height]);if(sp.light&&sp.light.length)spec.push([LIGHT[sp.light[0]]?LIGHT[sp.light[0]][1]:'i-sun','Освещение',sp.light.map(l=>LIGHT[l]?LIGHT[l][0]:'').join(', ')]);
+ if(sp.frost)spec.push(['i-frost','Зимостойкость',sp.frost]);if(sp.soil)spec.push(['i-soil','Почва',sp.soil]);if(sp.season)spec.push(['i-season','Сезон',sp.season]);
+ el.innerHTML=`<button class="x" type="button" aria-label="Закрыть">${ic('i-x')}</button><div class="pv">
+<div class="gal"><div class="gal-track" tabindex="0" aria-label="Фото">${imgs.map((u,i)=>`<img class="${art?'art':''}" src="${esc(u)}" alt="${esc(p.name)}${imgs.length>1?', фото '+(i+1):''}">`).join('')}</div>${imgs.length>1?`<div class="dots">${imgs.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}</div>
+<div class="pi"><span class="catname"><i></i>${esc(c.name)}</span><h2 id="pvName">${esc(p.name)}</h2>${p.latin?`<p class="lat">${esc(p.latin)}</p>`:''}
+<div class="bigpr" id="pvPrice"></div>
+${V.length>1?`<fieldset class="vars"><legend>Размер</legend>${V.map((x,i)=>`<label class="var"><input type="radio" name="pvv" value="${i}"${i?'':' checked'}><span>${esc(x.label)}</span><b>${rub(x.price)}</b></label>`).join('')}</fieldset>`:V.length===1?`<p class="muted" style="margin:0">${esc(V[0].label)}</p>`:''}
+${p.in_stock?`<div class="buyrow"><div class="qty"><button type="button" data-q="-1" aria-label="Меньше">−</button><output id="pvQ">1</output><button type="button" data-q="1" aria-label="Больше">+</button></div><button class="btn pri" type="button" id="pvAdd">${ic('i-bag')}Добавить в корзину</button></div>`
+ :`<p class="ferr">Сейчас нет в наличии. Позвоните${S.settings.phone?' по номеру '+esc(S.settings.phone):''} — подскажем, когда появится.</p>`}
+${spec.length?`<dl class="specs">${spec.map(([i,k,val])=>`<dt>${ic(i)}${k}</dt><dd>${esc(val)}</dd>`).join('')}</dl>`:''}
+${p.description?`<p class="desc">${esc(p.description)}</p>`:''}
+${S.me&&S.me.admin?`<a class="btn sm edit-link" href="#/admin/product/${p.id}">Изменить в админ-панели</a>`:''}</div></div>`;
+ const upd=()=>{const pr=priceOf(p,v)*q;$('#pvPrice').innerHTML=rub(pr)+(p.old_price>p.price&&V.length<2&&q===1?`<s>${rub(p.old_price)}</s>`:'');const o=$('#pvQ');if(o)o.textContent=q};upd();
+ el.querySelector('.x').onclick=()=>closePanel(el);
+ el.onchange=e=>{if(e.target.name==='pvv'){v=+e.target.value;upd()}};
+ el.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{q=Math.max(1,Math.min(999,q+ +b.dataset.q));upd()});
+ const add=$('#pvAdd');if(add)add.onclick=()=>{addToCart(p.id,v,q,el.querySelector('.gal-track img'));closePanel(el)};
+ const tr=el.querySelector('.gal-track');if(imgs.length>1)tr.addEventListener('scroll',()=>{const i=Math.round(tr.scrollLeft/tr.clientWidth);el.querySelectorAll('.dots i').forEach((d,k)=>d.classList.toggle('on',k===i))},{passive:true});
+ if(!el.classList.contains('on'))openPanel(el,()=>{if(location.hash.startsWith('#/p/')){if(sheetFromApp)history.back();else history.replaceState(null,'',location.pathname+location.search)}sheetFromApp=false})}
+
+/* =================== корзина и заказ =================== */
+function saveCart(){store.set('kp_cart',S.cart);updateCartBadge()}
+function cartCount(){return S.cart.reduce((s,l)=>s+l.qty,0)}
+function updateCartBadge(){const n=cartCount();$$('#cartTop .badge,#tbCart .badge').forEach(b=>{b.hidden=!n;b.textContent=n})}
+function addToCart(id,v,qty,fromImg){const p=byId(id);if(!p)return;const l=S.cart.find(x=>x.id===id&&x.v===v);if(l)l.qty=Math.min(999,l.qty+qty);else S.cart.push({id,v,qty});saveCart();
+ fly(fromImg);toast(`${p.name} — в корзине`)}
+function fly(from){const target=[$('#cartTop'),$('#tbCart')].find(b=>b&&b.offsetParent!==null);const bump=()=>$$('#cartTop .badge,#tbCart .badge').forEach(b=>{b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop')});
+ if(RM||!from||!target||!from.getBoundingClientRect().width){bump();return}
+ const a=from.getBoundingClientRect(),b=target.getBoundingClientRect(),c=from.cloneNode();c.className='fly';c.removeAttribute('loading');Object.assign(c.style,{left:a.left+'px',top:a.top+'px',width:a.width+'px',height:a.height+'px'});document.body.appendChild(c);
+ const dx=b.left+b.width/2-(a.left+a.width/2),dy=b.top+b.height/2-(a.top+a.height/2);
+ c.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${dx*.5}px,${dy*.5-60}px) scale(.55)`,opacity:1,offset:.55},{transform:`translate(${dx}px,${dy}px) scale(.12)`,opacity:.3}],{duration:700,easing:'cubic-bezier(.5,0,.3,1)'}).onfinish=()=>{c.remove();bump()}}
+function lines(){return S.cart.map(l=>{const p=byId(l.id);return{...l,p,ok:!!(p&&p.in_stock),price:p?priceOf(p,l.v):0,label:p?varOf(p,l.v):''}})}
+function openCart(step){S.step=step||(S.step==='done'?'list':S.step);renderCart();const el=$('#cart');if(!el.classList.contains('on'))openPanel(el)}
+function renderCart(){const el=$('#cart'),L=lines(),total=L.reduce((s,l)=>s+(l.ok?l.price*l.qty:0),0),bad=L.some(l=>!l.ok);
+ if(S.step==='done'){const o=S.lastOrder||{};el.innerHTML=`<div class="dh"><h2 id="cartH">Заказ оформлен</h2><button class="x" type="button" aria-label="Закрыть">${ic('i-x')}</button></div>
+<div class="db"><div class="done"><div class="ok">${ic('i-check')}</div><h3>Заказ № ${esc(o.id)} принят</h3><p class="muted">Мы позвоним по номеру ${esc(o.phone||'')}, чтобы подтвердить наличие и время${o.delivery==='delivery'?' доставки':' самовывоза'}.</p>
+<p class="muted">Сумма: <b>${rub(o.total)}</b></p>${S.me?'<a class="btn" href="#/account" data-close>Мои заказы</a>':''}</div></div>
+<div class="df"><button class="btn dark" type="button" data-close>Продолжить покупки</button></div>`}
+ else if(S.step==='form'&&L.length){const c=store.get('kp_contact',{}),me=S.me||{},d=c.delivery||'pickup';
+  el.innerHTML=`<div class="dh"><h2 id="cartH">Оформление заказа</h2><button class="x" type="button" aria-label="Закрыть">${ic('i-x')}</button></div>
+<form class="db form" id="orderForm" novalidate>
+<button class="rm" type="button" id="backCart" style="justify-self:start">Вернуться к корзине</button>
+<label class="fld"><span>Имя</span><input name="name" autocomplete="name" required value="${esc(c.name||me.name||'')}"></label>
+<label class="fld"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+7 900 000-00-00" value="${esc(c.phone||me.phone||'')}"></label>
+<label class="fld"><span>Почта — необязательно</span><input name="email" type="email" inputmode="email" autocomplete="email" value="${esc(c.email||'')}"></label>
+<div class="fld"><span>Как получить заказ</span><div class="seg">
+<label><input type="radio" name="delivery" value="pickup"${d==='pickup'?' checked':''}><b>Самовывоз</b><small>Из питомника</small></label>
+<label><input type="radio" name="delivery" value="delivery"${d==='delivery'?' checked':''}><b>Доставка</b><small>По Калининграду и области</small></label></div>
+<small id="dText">${esc(d==='delivery'?S.settings.delivery_text:S.settings.pickup_text)}</small></div>
+<label class="fld" id="addrF"${d==='delivery'?'':' hidden'}><span>Адрес доставки</span><input name="address" autocomplete="street-address" value="${esc(c.address||'')}"></label>
+<label class="fld"><span>Комментарий — необязательно</span><textarea name="comment" placeholder="Удобное время для звонка, вопросы по посадке"></textarea></label>
+<p class="ferr" id="oErr" role="alert"></p>
+<p class="legal">Нажимая «Подтвердить заказ», вы соглашаетесь на обработку имени и телефона для связи по заказу.</p></form>
+<div class="df"><div class="sum"><span>${L.length} ${plural(L.length,'позиция','позиции','позиций')}</span><b>${rub(total)}</b></div><button class="btn dark" type="submit" form="orderForm" id="oBtn">Подтвердить заказ</button></div>`;
+  const f=$('#orderForm');f.addEventListener('change',e=>{if(e.target.name==='delivery'){const dv=e.target.value==='delivery';$('#addrF').hidden=!dv;$('#dText').textContent=dv?S.settings.delivery_text:S.settings.pickup_text}});
+  $('#backCart').onclick=()=>{S.step='list';renderCart()};f.addEventListener('submit',e=>{e.preventDefault();submitOrder(f)})}
+ else{S.step='list';el.innerHTML=`<div class="dh"><h2 id="cartH">Корзина</h2><button class="x" type="button" aria-label="Закрыть">${ic('i-x')}</button></div>
+<div class="db">${L.length?L.map((l,i)=>{const p=l.p;return`<div class="ci${l.ok?'':' bad'}" style="--cc:${esc(p?catOf(p).color:'#999')}">${p?`<img class="${isArt(p)?'art':''}" src="${esc(img(p))}" alt="">`:'<span></span>'}
+<div><b>${p?esc(p.name):'Растение удалено из каталога'}</b><small>${esc(l.label)}${l.ok?'':(p?' · нет в наличии':'')}</small>
+<div class="row">${l.ok?`<div class="qty"><button type="button" data-cq="${i}" data-d="-1" aria-label="Меньше">−</button><output>${l.qty}</output><button type="button" data-cq="${i}" data-d="1" aria-label="Больше">+</button></div><b>${rub(l.price*l.qty)}</b>`:'<span></span>'}
+<button class="rm" type="button" data-rm="${i}">Убрать</button></div></div></div>`}).join('')
+ :`<div class="done"><div class="ok" style="background:var(--bg)">${ic('i-bag')}</div><h3>Корзина пуста</h3><p class="muted">Выберите растения в каталоге — они появятся здесь.</p><a class="btn pri" href="#catalog" data-close>Перейти в каталог</a></div>`}</div>
+${L.length?`<div class="df">${bad?'<p class="ferr">Уберите растения, которых нет в наличии, чтобы оформить заказ.</p>':''}<div class="sum"><span>Итого</span><b>${rub(total)}</b></div><button class="btn dark" type="button" id="toForm"${bad?' disabled':''}>Оформить заказ</button></div>`:''}`;
+  const tf=$('#toForm');if(tf)tf.onclick=()=>{S.step='form';renderCart()}}
+ el.querySelectorAll('.x,[data-close]').forEach(b=>b.addEventListener('click',()=>closePanel(el)))}
+$('#cart').addEventListener('click',e=>{const q=e.target.closest('[data-cq]'),r=e.target.closest('[data-rm]');
+ if(q){const l=S.cart[+q.dataset.cq];if(!l)return;l.qty=Math.max(1,Math.min(999,l.qty+ +q.dataset.d));saveCart();renderCart()}
+ if(r){S.cart.splice(+r.dataset.rm,1);saveCart();renderCart()}});
+async function submitOrder(f){const fd=new FormData(f),o=Object.fromEntries(fd.entries());o.items=S.cart.map(({id,v,qty})=>({id,v,qty}));
+ $$('.fld',f).forEach(x=>x.classList.remove('bad'));$('#oErr').textContent='';const btn=$('#oBtn');
+ try{checkOrder(o);btn.disabled=true;btn.textContent='Отправляем…';
+  const r=await api('order',{json:o});store.set('kp_contact',{name:o.name,phone:o.phone,email:o.email,delivery:o.delivery,address:o.address});
+  S.lastOrder={id:r.order.id,total:r.order.total,phone:o.phone,delivery:o.delivery};S.cart=[];saveCart();S.step='done';renderCart()}
+ catch(e){$('#oErr').textContent=e.message;if(e.field){const i=f.querySelector(`[name="${e.field}"]`);if(i){i.closest('.fld').classList.add('bad');i.focus()}}
+  if(e.product){await refreshCatalog();S.step='list';renderCart();toast(e.message,1)}}
+ finally{if(btn&&document.contains(btn)){btn.disabled=false;btn.textContent='Подтвердить заказ'}}}
+$('#cartTop').onclick=()=>openCart();$('#tbCart').onclick=()=>openCart();
+
+/* =================== вход и регистрация =================== */
+function updateAccUI(){const t=S.me?(S.me.name||S.me.login):'Войти';$('#accTop .lbl').textContent=t;$('#tbAcc span').textContent=S.me?'Профиль':'Войти'}
+function accClick(){if(S.me)location.hash='#/account';else openAuth('login')}
+$('#accTop').onclick=accClick;$('#tbAcc').onclick=accClick;
+function openAuth(tab,after){const el=$('#auth');
+ const draw=()=>{el.innerHTML=`<button class="x" type="button" aria-label="Закрыть">${ic('i-x')}</button><h2 id="authH">${tab==='login'?'Вход':'Регистрация'}</h2>
+<div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="${tab==='login'}" data-tab="login">Вход</button><button type="button" role="tab" aria-selected="${tab==='reg'}" data-tab="reg">Регистрация</button></div>
+<form class="form" id="authF" novalidate>
+<label class="fld"><span>Логин</span><input name="login" autocomplete="username" autocapitalize="off" spellcheck="false" required autofocus${tab==='reg'?' placeholder="латиницей или почта"':''}></label>
+<label class="fld"><span>Пароль</span><input name="password" type="password" autocomplete="${tab==='login'?'current-password':'new-password'}" required${tab==='reg'?' placeholder="не короче 8 символов"':''}></label>
+${tab==='reg'?`<label class="fld"><span>Имя — необязательно</span><input name="name" autocomplete="name"></label><label class="fld"><span>Телефон — необязательно</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel"></label>`
+ :'<label class="chk"><input type="checkbox" name="remember" checked>Запомнить меня на этом устройстве</label>'}
+<p class="ferr" id="aErr" role="alert"></p>
+<button class="btn dark" type="submit" id="aBtn">${tab==='login'?'Войти':'Создать аккаунт'}</button>
+${S.testAdmin?'<p class="legal">Сайт в тестовом режиме: после регистрации в профиле откроется админ-панель.</p>':''}</form>`;
+  el.querySelector('.x').onclick=()=>closePanel(el);
+  el.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;draw();el.querySelector('[name=login]').focus()});
+  $('#authF').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,o=Object.fromEntries(new FormData(f).entries()),btn=$('#aBtn');o.remember=!!o.remember;
+   $$('.fld',f).forEach(x=>x.classList.remove('bad'));$('#aErr').textContent='';btn.disabled=true;
+   try{const r=await api(tab==='login'?'login':'register',{json:o});S.me=r.me;updateAccUI();closePanel(el,true);
+    toast(tab==='login'?'Вы вошли':(S.me.admin?'Аккаунт создан. Админ-панель — в профиле':'Аккаунт создан'));
+    if(after)after();else if(location.hash.startsWith('#/account')||location.hash.startsWith('#/admin'))route();
+    if(location.hash.startsWith('#/p/'))openProduct(decodeURIComponent(location.hash.slice(4)))}
+   catch(x){$('#aErr').textContent=x.message;if(x.field){const i=f.querySelector(`[name="${x.field}"]`);if(i){i.closest('.fld').classList.add('bad');i.focus()}}}
+   finally{btn.disabled=false}})};
+ draw();if(!el.classList.contains('on'))openPanel(el)}
+
+/* =================== страницы: профиль и админ-панель =================== */
+const home=$('#home'),view=$('#view');
+function showHome(){if(home.hidden){home.hidden=false;view.hidden=true;view.innerHTML=''}$('#tbCat').classList.add('on')}
+function showView(){const was=view.hidden;home.hidden=true;view.hidden=false;$('#tbCat').classList.remove('on');if(was)scrollTo(0,0)}
+function route(){const h=location.hash;
+ if(h.startsWith('#/p/')){showHome();openProduct(decodeURIComponent(h.slice(4)));return}
+ const sh=$('#sheet');if(sh.classList.contains('on'))closePanel(sh,true);
+ if(h==='#/account'){showView();renderAccount();return}
+ if(h.startsWith('#/admin')){showView();renderAdmin(h);return}
+ const wasHidden=home.hidden;showHome();if(wasHidden&&h.length>1&&!h.startsWith('#/')){const t=document.getElementById(h.slice(1));if(t)setTimeout(()=>t.scrollIntoView(),30)}}
+addEventListener('hashchange',()=>{if(location.hash.startsWith('#/p/'))sheetFromApp=true;route()});
+const needLogin=(title,text)=>{view.innerHTML=`<div class="wrap page"><h1>${title}</h1><p class="muted">${text}</p><div class="tools"><button class="btn dark" type="button" id="vLogin">Войти</button><button class="btn" type="button" id="vReg">Зарегистрироваться</button></div></div>`;
+ $('#vLogin').onclick=()=>openAuth('login');$('#vReg').onclick=()=>openAuth('reg')};
+function ordHTML(o,admin){return`<article class="ord" data-oid="${o.id}"><div class="ord-h"><b>Заказ № ${o.id}</b>${admin?`<select data-st="${o.id}" aria-label="Статус заказа № ${o.id}">${Object.entries(STATUS).map(([k,v])=>`<option value="${k}"${o.status===k?' selected':''}>${v}</option>`).join('')}</select>`:`<span class="st st-${esc(o.status)}">${esc(STATUS[o.status]||o.status)}</span>`}</div>
+<div class="meta"><span class="muted">${fmtDate(o.created)}</span>${admin?`<span>${esc(o.name)}</span><a href="tel:+${digits(o.phone).replace(/^8(?=\d{10}$)/,'7')}">${esc(o.phone)}</a>${o.email?`<a href="mailto:${esc(o.email)}">${esc(o.email)}</a>`:''}`:''}<span>${o.delivery==='delivery'?'Доставка: '+esc(o.address):'Самовывоз'}</span></div>
+<ul>${o.items.map(i=>`<li>${esc(i.name)}${i.variant?', '+esc(i.variant):''} — ${i.qty} шт. × ${rub(i.price)}</li>`).join('')}</ul>
+${o.comment?`<p class="muted" style="margin:8px 0 0">Комментарий: ${esc(o.comment)}</p>`:''}<p style="margin:10px 0 0;font-weight:600">Итого ${rub(o.total)}</p></article>`}
+async function renderAccount(){if(!S.me){needLogin('Профиль','Войдите, чтобы видеть свои заказы. Регистрация займёт полминуты.');return}
+ const m=S.me;view.innerHTML=`<div class="wrap page"><h1>Здравствуйте${m.name?', '+esc(m.name):''}</h1><p class="muted">Логин: ${esc(m.login)}</p>
+${m.admin?`<div class="box"><h2>Админ-панель</h2><p class="muted" style="margin:-6px 0 16px">Растения, фото, цены и описания, заказы покупателей, категории и контакты питомника.</p><a class="btn dark" href="#/admin/products">Открыть админ-панель</a></div>`:''}
+<div class="box"><h2>Мои заказы</h2><div id="myOrders" class="loading">Загружаем заказы…</div></div>
+<div class="two"><form class="box form" id="profF"><h2>Контакты</h2><label class="fld"><span>Имя</span><input name="name" value="${esc(m.name)}" autocomplete="name"></label><label class="fld"><span>Телефон</span><input name="phone" type="tel" value="${esc(m.phone)}" autocomplete="tel"></label><p class="ferr" id="pfErr"></p><button class="btn" type="submit">Сохранить контакты</button></form>
+<form class="box form" id="pwF"><h2>Пароль</h2><label class="fld"><span>Текущий пароль</span><input name="old" type="password" autocomplete="current-password"></label><label class="fld"><span>Новый пароль</span><input name="new" type="password" autocomplete="new-password" placeholder="не короче 8 символов"></label><p class="ferr" id="pwErr"></p><button class="btn" type="submit">Сменить пароль</button></form></div>
+<div class="tools"><button class="btn ghost" type="button" id="logout">Выйти из аккаунта</button></div></div>`;
+ $('#logout').onclick=async()=>{try{await api('logout',{json:{}})}catch(e){}S.me=null;updateAccUI();location.hash='#/';toast('Вы вышли из аккаунта')};
+ $('#profF').onsubmit=async e=>{e.preventDefault();try{const r=await api('profile',{json:Object.fromEntries(new FormData(e.target).entries())});S.me=r.me;updateAccUI();toast('Контакты сохранены')}catch(x){$('#pfErr').textContent=x.message}};
+ $('#pwF').onsubmit=async e=>{e.preventDefault();$('#pwErr').textContent='';try{await api('password',{json:Object.fromEntries(new FormData(e.target).entries())});e.target.reset();toast('Пароль изменён')}catch(x){$('#pwErr').textContent=x.message}};
+ try{const r=await api('myorders'),box=$('#myOrders');if(!box)return;box.className='';box.innerHTML=r.orders.length?r.orders.map(o=>ordHTML(o)).join(''):'<p class="muted" style="margin:0">Заказов пока нет. Выберите растения в <a href="#catalog">каталоге</a>.</p>'}
+ catch(x){const b=$('#myOrders');if(b)b.textContent=x.message;if(x.status===401){S.me=null;updateAccUI();renderAccount()}}}
+
+const A={products:null,cats:null,edit:null,dirty:false};
+const ADM=[['products','Растения'],['orders','Заказы'],['categories','Категории'],['users','Пользователи'],['settings','Контакты и тексты']];
+async function renderAdmin(h){if(!S.me){needLogin('Админ-панель','Войдите или зарегистрируйтесь, чтобы открыть админ-панель.');return}
+ if(!S.me.admin){view.innerHTML=`<div class="wrap page"><h1>Нет доступа</h1><p class="muted">Админ-панель доступна только администраторам питомника.</p><a class="btn" href="#/">На главную</a></div>`;return}
+ const parts=h.split('/'),sec=parts[2]||'products',arg=parts[3]||'';const cur=sec==='product'?'products':sec;
+ view.innerHTML=`<div class="wrap page"><h1>Админ-панель</h1>${S.testAdmin?'<p class="testnote">Тестовый режим: админ-панель открыта всем зарегистрированным пользователям. Перед запуском выключите его в файле api/config.php — строка all_users_admin.</p>':''}
+<div class="adm" style="margin-top:22px"><nav class="anav" aria-label="Разделы админ-панели">${ADM.map(([k,v])=>`<a href="#/admin/${k}"${cur===k?' aria-current="page"':''}>${v}${k==='orders'?'<span class="n" id="newOrd" hidden></span>':''}</a>`).join('')}</nav><div id="adm"><p class="loading">Загружаем…</p></div></div></div>`;
+ try{if(sec==='product')await admEditor(arg);else if(sec==='orders')await admOrders();else if(sec==='categories')await admCats();else if(sec==='users')await admUsers();else if(sec==='settings')await admSettings();else await admProducts()}
+ catch(x){if(x.status===401||x.status===403){S.me=null;updateAccUI();needLogin('Админ-панель','Вход истёк. Войдите снова.');return}const a=$('#adm');if(a)a.innerHTML=`<p class="ferr">${esc(x.message)}</p>`}
+ countNew()}
+async function countNew(){try{const r=await api('adm_orders'),n=r.orders.filter(o=>o.status==='new').length,b=$('#newOrd');if(b){b.hidden=!n;b.textContent=n}}catch(e){}}
+async function loadAdm(){const r=await api('adm_products');A.products=r.products;A.cats=r.categories;S.cats=r.categories}
+const acat=id=>(A.cats||[]).find(c=>c.id===id)||{name:'Без категории',color:'#7d9188'};
+
+async function admProducts(){await loadAdm();const box=$('#adm');let q='',cat='';
+ box.innerHTML=`<div class="tools" style="margin-top:0"><label class="search"><svg class="i"><use href="#i-search"/></svg><span class="vh">Поиск</span><input id="aq" type="search" placeholder="Найти растение"></label>
+<select id="acat" aria-label="Категория"><option value="">Все категории</option>${A.cats.map(c=>`<option value="${c.id}">${esc(c.name)}</option>`).join('')}</select>
+<a class="btn pri" href="#/admin/product/new">Добавить растение</a></div><p class="count" id="acount"></p><div class="plist" id="plist"></div>`;
+ const draw=()=>{const L=A.products.filter(p=>(!cat||p.category_id===+cat)&&(!q||(p.name+' '+p.latin).toLowerCase().includes(q)));
+  $('#acount').textContent=`${L.length} из ${A.products.length}. Выключенные растения не видны покупателям.`;
+  $('#plist').innerHTML=L.map(p=>`<div class="prow${p.active?'':' off'}" style="--cc:${esc(acat(p.category_id).color)}"><img class="${isArt(p)?'art':''}" src="${esc(img(p))}" alt="">
+<div class="nm"><b>${esc(p.name)}</b><small>${esc(acat(p.category_id).name)}, ${(p.variants||[]).length>1?'от ':''}${rub(p.price)}</small></div>
+<div class="tg"><label class="sw"><input type="checkbox" data-tg="in_stock" data-id="${p.id}"${p.in_stock?' checked':''}>В наличии</label>
+<label class="sw"><input type="checkbox" data-tg="active" data-id="${p.id}"${p.active?' checked':''}>На сайте</label></div>
+<a class="btn sm" href="#/admin/product/${p.id}">Изменить</a></div>`).join('')||'<p class="muted">Ничего не найдено.</p>'};
+ draw();$('#aq').oninput=e=>{q=e.target.value.trim().toLowerCase();draw()};$('#acat').onchange=e=>{cat=e.target.value;draw()};
+ $('#plist').addEventListener('change',async e=>{const t=e.target.closest('[data-tg]');if(!t)return;const p=A.products.find(x=>x.id===+t.dataset.id);if(!p)return;const old=p[t.dataset.tg];p[t.dataset.tg]=t.checked?1:0;
+  try{const r=await api('adm_product_save',{json:p});Object.assign(p,r.product);toast(t.dataset.tg==='active'?(t.checked?'Растение показано на сайте':'Растение скрыто с сайта'):(t.checked?'Отмечено: в наличии':'Отмечено: нет в наличии'));draw();refreshCatalog()}
+  catch(x){p[t.dataset.tg]=old;t.checked=!!old;toast(x.message,1)}})}
+
+function prepImage(file,max,q){return new Promise((res,rej)=>{const fr=new FileReader();fr.onerror=()=>rej(err('Не удалось прочитать файл.'));
+ fr.onload=()=>{const im=new Image();im.onerror=()=>rej(err('Это не фото — выберите JPG, PNG или WebP.'));im.onload=()=>{const k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');
+  c.width=Math.max(1,Math.round(im.naturalWidth*k));c.height=Math.max(1,Math.round(im.naturalHeight*k));const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);
+  c.toBlob(b=>b?res(b):rej(err('Не удалось обработать фото.')),'image/jpeg',q)};im.src=fr.result};fr.readAsDataURL(file)})}
+
+async function admEditor(id){if(!A.products)await loadAdm();else if(!A.cats)await loadAdm();
+ const src=id==='new'?{id:0,name:'',latin:'',category_id:A.cats[0]?A.cats[0].id:null,price:0,old_price:0,variants:[{label:'',price:''}],specs:{light:['sun']},description:'',images:[],art:{},in_stock:1,active:1,hit:0}:A.products.find(p=>p.id===+id);
+ const box=$('#adm');if(!src){box.innerHTML='<p class="muted">Растение не найдено — возможно, его удалили.</p><a class="btn" href="#/admin/products">К списку растений</a>';return}
+ const E=JSON.parse(JSON.stringify(src));E.specs=E.specs&&!Array.isArray(E.specs)?E.specs:{};E.specs.light=E.specs.light||[];if(!E.variants||!E.variants.length)E.variants=[{label:'',price:E.price||''}];A.dirty=false;
+ box.innerHTML=`<div class="ed"><form id="edF" novalidate>
+<a class="rm" href="#/admin/products">К списку растений</a><h2 style="font-size:26px;margin:8px 0 0">${E.id?'Изменить растение':'Новое растение'}</h2>
+<div class="box form"><h2>Основное</h2>
+<label class="fld"><span>Название</span><input name="name" value="${esc(E.name)}" placeholder="Туя западная «Смарагд»" required></label>
+<label class="fld"><span>Латинское название — необязательно</span><input name="latin" value="${esc(E.latin)}" placeholder="Thuja occidentalis 'Smaragd'"></label>
+<label class="fld"><span>Категория</span><select name="category_id">${A.cats.map(c=>`<option value="${c.id}"${E.category_id===c.id?' selected':''}>${esc(c.name)}</option>`).join('')}<option value=""${E.category_id?'':' selected'}>Без категории</option></select></label>
+<label class="fld"><span>Описание</span><textarea name="description" rows="6" placeholder="Чем хорошо растение, где сажать, как ухаживать">${esc(E.description)}</textarea></label></div>
+<div class="box"><h2>Фото</h2><p class="muted" style="margin:-8px 0 14px;font-size:14px">Первое фото — главное, оно на карточке в каталоге. Пока фото нет, показывается рисунок.</p><div class="photos" id="photos"></div></div>
+<div class="box"><h2>Размеры и цены</h2><p class="muted" style="margin:-8px 0 14px;font-size:14px">Например «C3, 60–80 см» — 990 ₽. Если размер один, заполните одну строку.</p>
+<div id="vars"></div><button class="btn sm" type="button" id="addVar">Добавить размер</button>
+<label class="fld" style="margin-top:16px;max-width:260px"><span>Старая цена — для скидки, необязательно</span><input name="old_price" type="number" min="0" inputmode="numeric" value="${E.old_price||''}"></label></div>
+<div class="box form"><h2>Характеристики</h2>
+<div class="fld"><span>Освещение</span><div class="lightset">${Object.entries(LIGHT).map(([k,[t,i]])=>`<label><input type="checkbox" name="light" value="${k}"${E.specs.light.includes(k)?' checked':''}>${ic(i)}${t}</label>`).join('')}</div></div>
+<div class="two"><label class="fld"><span>Высота</span><input name="height" value="${esc(E.specs.height||'')}" placeholder="4–5 м"></label>
+<label class="fld"><span>Зимостойкость</span><input name="frost" value="${esc(E.specs.frost||'')}" placeholder="до −35 °C"></label>
+<label class="fld"><span>Почва</span><input name="soil" value="${esc(E.specs.soil||'')}" placeholder="Любая садовая"></label>
+<label class="fld"><span>Сезон</span><input name="season" value="${esc(E.specs.season||'')}" placeholder="Цветёт в июне"></label></div></div>
+<div class="box"><h2>Показ на сайте</h2><div style="display:grid;gap:12px">
+<label class="sw"><input type="checkbox" name="in_stock"${E.in_stock?' checked':''}>В наличии — можно заказать</label>
+<label class="sw"><input type="checkbox" name="active"${E.active?' checked':''}>Показывать на сайте</label>
+<label class="sw"><input type="checkbox" name="hit"${E.hit?' checked':''}>Хит сезона — выше в каталоге и с отметкой</label></div></div>
+<div class="savebar"><span class="msg" id="edMsg"></span>${E.id?'<button class="btn danger" type="button" id="edDel">Удалить</button>':''}<button class="btn dark" type="submit" id="edSave">Сохранить</button></div>
+</form><aside class="ed-prev" aria-label="Как увидят покупатели"><div id="edPrev"></div><p>Так растение увидят покупатели</p></aside></div>`;
+ const f=$('#edF');
+ const drawVars=()=>{$('#vars').innerHTML=E.variants.map((v,i)=>`<div class="vrow"><input data-vl="${i}" value="${esc(v.label)}" placeholder="C3, 60–80 см" aria-label="Размер ${i+1}"><input data-vp="${i}" type="number" min="0" inputmode="numeric" value="${esc(v.price)}" placeholder="Цена, ₽" aria-label="Цена размера ${i+1}"><button type="button" data-vx="${i}" aria-label="Убрать размер ${i+1}"${E.variants.length<2?' disabled':''}>×</button></div>`).join('')};
+ const drawPhotos=()=>{$('#photos').innerHTML=E.images.map((u,i)=>`<div class="photo"><img src="${esc(u)}" alt="Фото ${i+1}">${i?'':'<span class="cover">Главное</span>'}<div class="pb">
+<button type="button" data-pm="${i}" data-d="-1" aria-label="Сдвинуть раньше"${i?'':' disabled'}>‹</button><button type="button" data-px="${i}" aria-label="Удалить фото">×</button><button type="button" data-pm="${i}" data-d="1" aria-label="Сдвинуть позже"${i<E.images.length-1?'':' disabled'}>›</button></div></div>`).join('')+
+  (E.images.length<12?`<label class="upl"><svg class="i" style="width:30px;height:30px"><use href="#i-leaf"/></svg><span id="uplT">Загрузить фото</span><input type="file" accept="image/*" multiple id="uplI"></label>`:'');
+  const u=$('#uplI');if(u)u.onchange=()=>upload([...u.files])};
+ const read=()=>{const fd=new FormData(f);E.name=fd.get('name');E.latin=fd.get('latin');E.category_id=fd.get('category_id')?+fd.get('category_id'):null;E.description=fd.get('description');E.old_price=fd.get('old_price');
+  E.specs={light:fd.getAll('light'),height:fd.get('height'),frost:fd.get('frost'),soil:fd.get('soil'),season:fd.get('season')};E.in_stock=fd.get('in_stock')?1:0;E.active=fd.get('active')?1:0;E.hit=fd.get('hit')?1:0;
+  $$('[data-vl]',f).forEach(i=>E.variants[+i.dataset.vl].label=i.value);$$('[data-vp]',f).forEach(i=>E.variants[+i.dataset.vp].price=i.value)};
+ const prev=()=>{read();const vs=E.variants.filter(v=>+v.price>0),p={...E,slug:'preview',price:vs.length?Math.min(...vs.map(v=>+v.price)):0,variants:vs.map(v=>({label:v.label,price:+v.price})),old_price:+E.old_price||0};
+  const keep=S.cats;S.cats=A.cats;$('#edPrev').innerHTML=cardHTML(p).replace(/href="[^"]*"/g,'');S.cats=keep};
+ const msg=(t,c)=>{const m=$('#edMsg');m.textContent=t;m.className='msg '+(c||'')};
+ async function upload(files){if(!files.length)return;msg('');const t=$('#uplT');let done=0;
+  for(const file of files.slice(0,12-E.images.length)){if(t)t.textContent=`Загружаем ${done+1} из ${files.length}…`;
+   try{const blob=await prepImage(file,S.mode==='server'?1600:900,S.mode==='server'?.86:.8),fd=new FormData();fd.append('photo',blob,'photo.jpg');const r=await api('adm_upload',{body:fd});E.images.push(r.path);done++;A.dirty=true}
+   catch(x){msg(x.message,'err');break}}
+  drawPhotos();prev();if(done)msg(`Фото добавлено: ${done}. Нажмите «Сохранить».`)}
+ drawVars();drawPhotos();prev();
+ f.addEventListener('input',()=>{A.dirty=true;prev()});f.addEventListener('change',()=>{A.dirty=true;prev()});
+ $('#addVar').onclick=()=>{read();E.variants.push({label:'',price:''});drawVars();A.dirty=true;f.querySelector(`[data-vl="${E.variants.length-1}"]`).focus()};
+ $('#vars').addEventListener('click',e=>{const b=e.target.closest('[data-vx]');if(!b||E.variants.length<2)return;read();E.variants.splice(+b.dataset.vx,1);drawVars();prev();A.dirty=true});
+ $('#photos').addEventListener('click',e=>{const m=e.target.closest('[data-pm]'),x=e.target.closest('[data-px]');if(m){const i=+m.dataset.pm,j=i+ +m.dataset.d;[E.images[i],E.images[j]]=[E.images[j],E.images[i]];drawPhotos();prev();A.dirty=true}
+  if(x){E.images.splice(+x.dataset.px,1);drawPhotos();prev();A.dirty=true}});
+ f.addEventListener('submit',async e=>{e.preventDefault();read();$$('.fld',f).forEach(x=>x.classList.remove('bad'));const btn=$('#edSave');
+  try{const p=cleanProductDraft({...E,variants:E.variants.map(v=>({label:v.label,price:v.price}))});btn.disabled=true;btn.textContent='Сохраняем…';
+   const r=await api('adm_product_save',{json:p});A.dirty=false;const i=A.products.findIndex(x=>x.id===r.product.id);if(i>=0)A.products[i]=r.product;else A.products.push(r.product);
+   refreshCatalog();if(!E.id){toast('Растение добавлено');location.replace('#/admin/product/'+r.product.id);return}Object.assign(E,r.product);msg('Сохранено — уже на сайте.','ok')}
+  catch(x){msg(x.message,'err');if(x.field){const i=f.querySelector(`[name="${x.field}"]`)||(x.field==='variants'&&f.querySelector('[data-vl]'));if(i){i.closest('.fld')&&i.closest('.fld').classList.add('bad');i.focus()}}}
+  finally{if(document.contains(btn)){btn.disabled=false;btn.textContent='Сохранить'}}});
+ const del=$('#edDel');let ask=false;if(del)del.onclick=async()=>{if(!ask){ask=true;del.textContent='Точно удалить? Нажмите ещё раз';return}
+  try{await api('adm_product_delete',{json:{id:E.id}});A.products=A.products.filter(p=>p.id!==E.id);A.dirty=false;toast('Растение удалено');refreshCatalog();location.hash='#/admin/products'}catch(x){msg(x.message,'err')}}}
+addEventListener('beforeunload',e=>{if(A.dirty&&location.hash.startsWith('#/admin/product')){e.preventDefault();e.returnValue=''}});
+
+async function admOrders(){const r=await api('adm_orders'),box=$('#adm');const O=r.orders;let fl=O.some(o=>o.status==='new')||!O.length?'new':'all';
+ const draw=()=>{const cnt=k=>O.filter(o=>k==='all'||o.status===k).length;
+  box.innerHTML=`<div class="ofl" role="toolbar" aria-label="Статус">${[['new','Новые'],['confirmed','Подтверждённые'],['ready','Собранные'],['done','Выполненные'],['cancelled','Отменённые'],['all','Все']].map(([k,v])=>`<button class="chip" type="button" data-of="${k}" aria-pressed="${fl===k}">${v} <span class="n">${cnt(k)}</span></button>`).join('')}</div>
+<div>${O.filter(o=>fl==='all'||o.status===fl).map(o=>ordHTML(o,true)).join('')||`<p class="muted" style="margin-top:18px">${fl==='new'?'Новых заказов нет. Когда покупатель оформит заказ, он появится здесь.':'Здесь пока пусто.'}</p>`}</div>`};
+ draw();box.onclick=e=>{const b=e.target.closest('[data-of]');if(b){fl=b.dataset.of;draw()}};
+ box.onchange=async e=>{const s=e.target.closest('[data-st]');if(!s)return;const o=O.find(x=>x.id===+s.dataset.st),old=o.status;o.status=s.value;
+  try{await api('adm_order_status',{json:{id:o.id,status:s.value}});toast(`Заказ № ${o.id}: ${STATUS[s.value]}`);draw();countNew()}catch(x){o.status=old;draw();toast(x.message,1)}}}
+
+async function admCats(){await loadAdm();const box=$('#adm');let ask=0;
+ const n=id=>A.products.filter(p=>p.category_id===id).length;
+ const draw=()=>{box.innerHTML=`<div class="box" style="margin-top:0"><h2>Категории каталога</h2><p class="muted" style="margin:-8px 0 8px;font-size:14px">Цвет категории — это полоска на карточках растений. Порядок здесь — порядок в каталоге.</p>
+${A.cats.map((c,i)=>`<div class="crow" data-cid="${c.id}"><input type="color" value="${esc(c.color)}" aria-label="Цвет категории ${esc(c.name)}"><input type="text" value="${esc(c.name)}" aria-label="Название категории"><span class="muted" style="font-size:13px;white-space:nowrap">${n(c.id)} шт.</span>
+<span class="mini"><button type="button" data-cu="${i}" aria-label="Выше"${i?'':' disabled'}>↑</button><button type="button" data-cd="${i}" aria-label="Ниже"${i<A.cats.length-1?'':' disabled'}>↓</button><button type="button" data-cdel="${c.id}" aria-label="Удалить категорию" title="${ask===c.id?'Нажмите ещё раз, чтобы удалить':'Удалить'}" style="${ask===c.id?'background:#f8e0de;color:#8a1f17':''}">×</button></span></div>`).join('')}
+<form class="crow" id="catAdd" style="margin-top:16px"><input type="color" name="color" value="#5b8c3a" aria-label="Цвет новой категории"><input type="text" name="name" placeholder="Новая категория, например «Газон»" aria-label="Название новой категории"><span></span><button class="btn sm dark" type="submit">Добавить</button></form>
+<p class="ferr" id="cErr"></p></div>`};
+ draw();
+ const save=async(c)=>{try{const r=await api('adm_category_save',{json:c});A.cats=r.categories;toast('Категория сохранена');refreshCatalog()}catch(x){$('#cErr').textContent=x.message}};
+ box.onchange=e=>{const row=e.target.closest('[data-cid]');if(!row)return;const c=A.cats.find(x=>x.id===+row.dataset.cid);save({id:c.id,name:row.querySelector('[type=text]').value,color:row.querySelector('[type=color]').value})};
+ box.onclick=async e=>{const u=e.target.closest('[data-cu]'),d=e.target.closest('[data-cd]'),x=e.target.closest('[data-cdel]');
+  if(u||d){const i=+(u||d).dataset[u?'cu':'cd'],j=i+(u?-1:1);[A.cats[i],A.cats[j]]=[A.cats[j],A.cats[i]];draw();try{const r=await api('adm_category_order',{json:{ids:A.cats.map(c=>c.id)}});A.cats=r.categories;refreshCatalog()}catch(er){$('#cErr').textContent=er.message}}
+  if(x){const id=+x.dataset.cdel;if(ask!==id){ask=id;draw();return}ask=0;try{const r=await api('adm_category_delete',{json:{id}});A.cats=r.categories;draw();toast('Категория удалена');refreshCatalog()}catch(er){draw();$('#cErr').textContent=er.message}}};
+ box.onsubmit=async e=>{if(e.target.id!=='catAdd')return;e.preventDefault();const fd=new FormData(e.target);try{const r=await api('adm_category_save',{json:{name:fd.get('name'),color:fd.get('color')}});A.cats=r.categories;draw();toast('Категория добавлена');refreshCatalog()}catch(x){$('#cErr').textContent=x.message}}}
+
+async function admUsers(){const r=await api('adm_users'),box=$('#adm');
+ box.innerHTML=`<div class="box" style="margin-top:0"><h2>Пользователи</h2>${r.test_admin?'<p class="testnote" style="margin:-4px 0 14px">Сейчас включён тестовый режим, поэтому админ-панель доступна всем. Роль «Администратор» начнёт работать, когда тестовый режим выключат.</p>':''}
+${r.users.length?`<table class="utable"><thead><tr><th>Логин</th><th>Имя и телефон</th><th>Заказов</th><th>Регистрация</th><th>Роль</th></tr></thead><tbody>
+${r.users.map(u=>`<tr><td><b>${esc(u.login)}</b>${S.me&&u.id===S.me.id?' <span class="muted">(вы)</span>':''}</td><td>${esc(u.name||'—')}<br><span class="muted">${esc(u.phone||'')}</span></td><td>${u.orders}</td><td class="muted">${fmtDate(u.created)}</td>
+<td><select data-role="${u.id}" aria-label="Роль ${esc(u.login)}"><option value="customer"${u.role!=='admin'?' selected':''}>Покупатель</option><option value="admin"${u.role==='admin'?' selected':''}>Администратор</option></select></td></tr>`).join('')}</tbody></table>`:'<p class="muted">Пока никто не зарегистрировался.</p>'}</div>`;
+ box.onchange=async e=>{const s=e.target.closest('[data-role]');if(!s)return;try{await api('adm_user_role',{json:{id:+s.dataset.role,role:s.value}});toast('Роль изменена')}catch(x){toast(x.message,1)}}}
+
+async function admSettings(){const r=await api('adm_settings'),s=r.settings,box=$('#adm');
+ const F=(k,label,ph='',area,hint)=>`<label class="fld"><span>${label}</span>${area?`<textarea name="${k}" rows="3" placeholder="${esc(ph)}">${esc(s[k]||'')}</textarea>`:`<input name="${k}" value="${esc(s[k]||'')}" placeholder="${esc(ph)}">`}${hint?`<small>${hint}</small>`:''}</label>`;
+ box.innerHTML=`<form id="setF" novalidate>
+<div class="box form" style="margin-top:0"><h2>Питомник</h2>${F('name','Название','Балтийский сад')}${F('tagline','Подпись под названием','Питомник растений в Калининграде')}</div>
+<div class="box form"><h2>Первый экран</h2>${F('hero_title','Заголовок','',1)}${F('hero_text','Текст под заголовком','',1)}</div>
+<div class="box form"><h2>Контакты</h2><div class="two">${F('phone','Телефон','+7 (900) 000-00-00')}${F('email','Почта для покупателей','info@example.ru')}</div>
+${F('address','Адрес питомника','Калининград, ул. …')}${F('hours','Часы работы','Ежедневно с 9:00 до 20:00')}
+${F('map_url','Ссылка на карту','https://yandex.ru/maps/…','', 'Откройте питомник на Яндекс Картах, нажмите «Поделиться» и вставьте ссылку.')}
+<div class="two">${F('telegram','Telegram','https://t.me/логин')}${F('whatsapp','WhatsApp','https://wa.me/79000000000')}</div></div>
+<div class="box form"><h2>Получение заказа</h2>${F('pickup_text','Текст о самовывозе','',1)}${F('delivery_text','Текст о доставке','',1)}</div>
+<div class="box form"><h2>Уведомления о заказах</h2>${F('notify_email','Почта, на которую приходят новые заказы','owner@example.ru','',S.mode==='server'?'Письмо отправляет хостинг. Если письма не приходят, проверьте папку «Спам».':'В демо-режиме письма не отправляются.')}</div>
+<div class="savebar"><span class="msg" id="sMsg"></span><button class="btn dark" type="submit">Сохранить</button></div></form>`;
+ $('#setF').onsubmit=async e=>{e.preventDefault();const m=$('#sMsg');try{const r2=await api('adm_settings_save',{json:{settings:Object.fromEntries(new FormData(e.target).entries())}});S.settings={...S.settings,...r2.settings};delete S.settings.notify_email;applySettings();m.className='msg ok';m.textContent='Сохранено — уже на сайте.'}
+  catch(x){m.className='msg err';m.textContent=x.message}}}
+
+boot();
+
+</script>
+</body>
+</html>

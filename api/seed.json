@@ -1,0 +1,943 @@
+{
+ "categories": [
+  {
+   "id": 1,
+   "name": "Хвойные",
+   "slug": "hvoynye",
+   "color": "#2e6a4e",
+   "sort": 0
+  },
+  {
+   "id": 2,
+   "name": "Плодовые деревья",
+   "slug": "plodovye",
+   "color": "#e2843b",
+   "sort": 1
+  },
+  {
+   "id": 3,
+   "name": "Ягодные кустарники",
+   "slug": "yagodnye",
+   "color": "#6d3b78",
+   "sort": 2
+  },
+  {
+   "id": 4,
+   "name": "Розы",
+   "slug": "rozy",
+   "color": "#cf4a71",
+   "sort": 3
+  },
+  {
+   "id": 5,
+   "name": "Декоративные кустарники",
+   "slug": "kustarniki",
+   "color": "#2f7aa6",
+   "sort": 4
+  },
+  {
+   "id": 6,
+   "name": "Многолетники",
+   "slug": "mnogoletniki",
+   "color": "#c49a20",
+   "sort": 5
+  }
+ ],
+ "products": [
+  {
+   "category_id": 1,
+   "slug": "tuya-smaragd",
+   "name": "Туя западная «Смарагд»",
+   "latin": "Thuja occidentalis 'Smaragd'",
+   "variants": [
+    {
+     "label": "C3, 60–80 см",
+     "price": 990
+    },
+    {
+     "label": "C5, 80–100 см",
+     "price": 1490
+    },
+    {
+     "label": "C10, 120–140 см",
+     "price": 2900
+    }
+   ],
+   "price": 990,
+   "old_price": 0,
+   "art": {
+    "k": "thuja",
+    "c": "#2f7d4f"
+   },
+   "specs": {
+    "height": "4–5 м, ширина 1–1,5 м",
+    "light": [
+     "sun",
+     "part"
+    ],
+    "frost": "до −35 °C",
+    "soil": "Любая садовая, без застоя воды",
+    "season": "Вечнозелёная"
+   },
+   "description": "Узкая плотная колонна, которая держит форму без стрижки и не буреет зимой. Лучшее растение для живой изгороди вдоль забора: высаживайте через 60–70 см. Первые две весны притеняйте от яркого солнца.",
+   "hit": 1,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 1,
+   "sort": 0
+  },
+  {
+   "category_id": 1,
+   "slug": "tuya-brabant",
+   "name": "Туя западная «Брабант»",
+   "latin": "Thuja occidentalis 'Brabant'",
+   "variants": [
+    {
+     "label": "C3, 80–100 см",
+     "price": 890
+    },
+    {
+     "label": "C10, 150–170 см",
+     "price": 2600
+    }
+   ],
+   "price": 890,
+   "old_price": 0,
+   "art": {
+    "k": "thuja",
+    "c": "#4a8a3c",
+    "w": 1.25
+   },
+   "specs": {
+    "height": "до 5 м при стрижке",
+    "light": [
+     "sun",
+     "part"
+    ],
+    "frost": "до −35 °C",
+    "soil": "Влажная, плодородная",
+    "season": "Вечнозелёная"
+   },
+   "description": "Самая быстрорастущая из туй — прибавляет до 30 см в год. Конус шире, чем у «Смарагда», поэтому на изгородь нужно меньше растений. Хорошо переносит стрижку.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 2,
+   "sort": 1
+  },
+  {
+   "category_id": 1,
+   "slug": "el-glauka-globoza",
+   "name": "Ель колючая «Глаука Глобоза»",
+   "latin": "Picea pungens 'Glauca Globosa'",
+   "variants": [
+    {
+     "label": "C5, 40–50 см",
+     "price": 2900
+    },
+    {
+     "label": "C15, 70–80 см",
+     "price": 6900
+    }
+   ],
+   "price": 2900,
+   "old_price": 0,
+   "art": {
+    "k": "spruce",
+    "c": "#7fa6b5",
+    "w": 1.6
+   },
+   "specs": {
+    "height": "1–1,5 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −40 °C",
+    "soil": "Дренированная",
+    "season": "Вечнозелёная"
+   },
+   "description": "Карликовая голубая ель с плотной округлой кроной. Растёт медленно, поэтому подходит для небольших участков, альпинариев и контейнеров на террасе. Цвет хвои ярче всего на солнце.",
+   "hit": 1,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 3,
+   "sort": 2
+  },
+  {
+   "category_id": 1,
+   "slug": "mozhzhevelnik-blu-chip",
+   "name": "Можжевельник горизонтальный «Блю Чип»",
+   "latin": "Juniperus horizontalis 'Blue Chip'",
+   "variants": [
+    {
+     "label": "C2, ⌀ 20–30 см",
+     "price": 590
+    },
+    {
+     "label": "C5, ⌀ 40–50 см",
+     "price": 1190
+    }
+   ],
+   "price": 590,
+   "old_price": 0,
+   "art": {
+    "k": "juniper",
+    "c": "#6f9aa8"
+   },
+   "specs": {
+    "height": "20–30 см, ширина до 1,5 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −40 °C",
+    "soil": "Песчаная, лёгкая",
+    "season": "Вечнозелёный"
+   },
+   "description": "Стелющийся почвопокровник с серебристо-голубой хвоей, к зиме она становится сливовой. Закрывает склоны, края дорожек и камни, сдерживает сорняки.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 4,
+   "sort": 3
+  },
+  {
+   "category_id": 1,
+   "slug": "sosna-mugus",
+   "name": "Сосна горная «Мугус»",
+   "latin": "Pinus mugo var. mugus",
+   "variants": [
+    {
+     "label": "C3, 30–40 см",
+     "price": 1290
+    },
+    {
+     "label": "C10, 50–60 см",
+     "price": 3400
+    }
+   ],
+   "price": 1290,
+   "old_price": 0,
+   "art": {
+    "k": "pine",
+    "c": "#3f7a45"
+   },
+   "specs": {
+    "height": "1,5–2 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −40 °C",
+    "soil": "Любая, кроме заболоченной",
+    "season": "Вечнозелёная"
+   },
+   "description": "Неприхотливая подушковидная сосна для солнечных мест. Легко формируется в «облака» прищипкой молодых свечей в мае. Не боится морских ветров.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 5,
+   "sort": 4
+  },
+  {
+   "category_id": 2,
+   "slug": "yablonya-antonovka",
+   "name": "Яблоня «Антоновка»",
+   "latin": "Malus domestica 'Antonovka'",
+   "variants": [
+    {
+     "label": "2 года, ЗКС",
+     "price": 1290
+    }
+   ],
+   "price": 1290,
+   "old_price": 0,
+   "art": {
+    "k": "tree",
+    "c": "#d8d35a"
+   },
+   "specs": {
+    "height": "до 5 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −35 °C",
+    "soil": "Суглинок, без застоя воды",
+    "season": "Урожай в сентябре"
+   },
+   "description": "Классический зимний сорт с ароматными кисло-сладкими яблоками. Плоды хранятся до января и хороши для мочения и пирогов. Начинает плодоносить на 5–6 год.",
+   "hit": 1,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 6,
+   "sort": 5
+  },
+  {
+   "category_id": 2,
+   "slug": "yablonya-melba",
+   "name": "Яблоня «Мельба»",
+   "latin": "Malus domestica 'Melba'",
+   "variants": [
+    {
+     "label": "2 года, ЗКС",
+     "price": 1290
+    }
+   ],
+   "price": 1290,
+   "old_price": 0,
+   "art": {
+    "k": "tree",
+    "c": "#d9473a"
+   },
+   "specs": {
+    "height": "3–4 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −30 °C",
+    "soil": "Плодородная, рыхлая",
+    "season": "Урожай в конце августа"
+   },
+   "description": "Летне-осенний сорт с красными полосатыми яблоками и карамельным вкусом. Плодоносит рано — на 3–4 год после посадки.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 7,
+   "sort": 6
+  },
+  {
+   "category_id": 2,
+   "slug": "grusha-chizhovskaya",
+   "name": "Груша «Чижовская»",
+   "latin": "Pyrus communis 'Chizhovskaya'",
+   "variants": [
+    {
+     "label": "2 года, ЗКС",
+     "price": 1390
+    }
+   ],
+   "price": 1390,
+   "old_price": 0,
+   "art": {
+    "k": "tree",
+    "c": "#c9cf4e",
+    "shape": "pear"
+   },
+   "specs": {
+    "height": "2,5–3 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −30 °C",
+    "soil": "Плодородная, влажная",
+    "season": "Урожай в конце августа"
+   },
+   "description": "Невысокая груша с жёлто-зелёными плодами с румянцем. Частично самоплодна, но с соседом-опылителем урожай заметно больше.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 8,
+   "sort": 7
+  },
+  {
+   "category_id": 2,
+   "slug": "chereshnya-revna",
+   "name": "Черешня «Ревна»",
+   "latin": "Prunus avium 'Revna'",
+   "variants": [
+    {
+     "label": "2 года, ЗКС",
+     "price": 1590
+    }
+   ],
+   "price": 1590,
+   "old_price": 0,
+   "art": {
+    "k": "tree",
+    "c": "#8e1b2a",
+    "small": 1
+   },
+   "specs": {
+    "height": "до 4 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −30 °C",
+    "soil": "Лёгкая, плодородная",
+    "season": "Урожай в июле"
+   },
+   "description": "Зимостойкая черешня с тёмно-красными плотными ягодами, которые не трескаются в дождь. Нужен опылитель — другая черешня рядом.",
+   "hit": 0,
+   "in_stock": 0,
+   "active": 1,
+   "images": [],
+   "id": 9,
+   "sort": 8
+  },
+  {
+   "category_id": 2,
+   "slug": "sliva-renklod",
+   "name": "Слива «Ренклод зелёный»",
+   "latin": "Prunus domestica 'Reine Claude Verte'",
+   "variants": [
+    {
+     "label": "2 года, ЗКС",
+     "price": 1390
+    }
+   ],
+   "price": 1390,
+   "old_price": 0,
+   "art": {
+    "k": "tree",
+    "c": "#9fbf55",
+    "small": 1
+   },
+   "specs": {
+    "height": "до 5 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −28 °C",
+    "soil": "Суглинок, влажная",
+    "season": "Урожай в августе"
+   },
+   "description": "Медовые зелёно-жёлтые сливы с тающей мякотью. Любит тёплое защищённое место — в мягкой калининградской зиме чувствует себя хорошо.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 10,
+   "sort": 9
+  },
+  {
+   "category_id": 3,
+   "slug": "golubika-blyukrop",
+   "name": "Голубика высокорослая «Блюкроп»",
+   "latin": "Vaccinium corymbosum 'Bluecrop'",
+   "variants": [
+    {
+     "label": "C2, 30–40 см",
+     "price": 790
+    },
+    {
+     "label": "C3, 50–60 см",
+     "price": 1190
+    }
+   ],
+   "price": 790,
+   "old_price": 0,
+   "art": {
+    "k": "berry",
+    "c": "#4a5fa8"
+   },
+   "specs": {
+    "height": "1,5–2 м",
+    "light": [
+     "sun",
+     "part"
+    ],
+    "frost": "до −30 °C",
+    "soil": "Кислая, pH 4–5",
+    "season": "Урожай в июле–августе"
+   },
+   "description": "Самый надёжный сорт голубики: крупные ягоды, урожай до 6 кг с куста. Сажайте в кислый торф с хвойной подстилкой — от этого зависит, приживётся ли куст.",
+   "hit": 1,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 11,
+   "sort": 10
+  },
+  {
+   "category_id": 3,
+   "slug": "smorodina-yadryonaya",
+   "name": "Смородина чёрная «Ядрёная»",
+   "latin": "Ribes nigrum 'Yadrenaya'",
+   "variants": [
+    {
+     "label": "2 года, ЗКС",
+     "price": 490
+    }
+   ],
+   "price": 490,
+   "old_price": 0,
+   "art": {
+    "k": "berry",
+    "c": "#1f1b26"
+   },
+   "specs": {
+    "height": "1–1,5 м",
+    "light": [
+     "sun",
+     "part"
+    ],
+    "frost": "до −35 °C",
+    "soil": "Плодородная, влажная",
+    "season": "Урожай в июле"
+   },
+   "description": "Один из самых крупноплодных сортов: ягоды размером с вишню. Вкус кисло-сладкий, хорош для варенья и заморозки.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 12,
+   "sort": 11
+  },
+  {
+   "category_id": 3,
+   "slug": "malina-polka",
+   "name": "Малина ремонтантная «Полка»",
+   "latin": "Rubus idaeus 'Polka'",
+   "variants": [
+    {
+     "label": "Саженец, ЗКС",
+     "price": 390
+    },
+    {
+     "label": "Комплект из 5 саженцев",
+     "price": 1690
+    }
+   ],
+   "price": 390,
+   "old_price": 0,
+   "art": {
+    "k": "cane",
+    "c": "#c8213f"
+   },
+   "specs": {
+    "height": "1,2–1,5 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −30 °C",
+    "soil": "Рыхлая, плодородная",
+    "season": "Урожай с августа до заморозков"
+   },
+   "description": "Ремонтантная малина плодоносит на побегах текущего года, поэтому осенью кусты просто скашивают — никаких укрытий. Ягоды крупные и плотные.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 13,
+   "sort": 12
+  },
+  {
+   "category_id": 3,
+   "slug": "kryzhovnik-komandor",
+   "name": "Крыжовник «Командор»",
+   "latin": "Ribes uva-crispa 'Komandor'",
+   "variants": [
+    {
+     "label": "2 года, ЗКС",
+     "price": 490
+    }
+   ],
+   "price": 490,
+   "old_price": 0,
+   "art": {
+    "k": "berry",
+    "c": "#7a2e2a"
+   },
+   "specs": {
+    "height": "1–1,2 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −30 °C",
+    "soil": "Плодородная",
+    "season": "Урожай в июле"
+   },
+   "description": "Почти без шипов — собирать ягоды можно без перчаток. Сладкие тёмно-красные ягоды, устойчив к мучнистой росе.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 14,
+   "sort": 13
+  },
+  {
+   "category_id": 4,
+   "slug": "roza-leonardo",
+   "name": "Роза флорибунда «Леонардо да Винчи»",
+   "latin": "Rosa 'Leonardo da Vinci'",
+   "variants": [
+    {
+     "label": "C3, 2 года",
+     "price": 890
+    }
+   ],
+   "price": 890,
+   "old_price": 0,
+   "art": {
+    "k": "rose",
+    "c": "#e86f97"
+   },
+   "specs": {
+    "height": "80–100 см",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −25 °C, с укрытием",
+    "soil": "Плодородная, дренированная",
+    "season": "Цветёт с июня до осени"
+   },
+   "description": "Густомахровые розовые цветки старинной формы собраны в кисти и не выгорают на солнце. Устойчива к дождю и болезням.",
+   "hit": 1,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 15,
+   "sort": 14
+  },
+  {
+   "category_id": 4,
+   "slug": "roza-flammentanc",
+   "name": "Роза плетистая «Фламментанц»",
+   "latin": "Rosa 'Flammentanz'",
+   "variants": [
+    {
+     "label": "C3, 2 года",
+     "price": 990
+    }
+   ],
+   "price": 990,
+   "old_price": 0,
+   "art": {
+    "k": "rose",
+    "c": "#c8162f",
+    "climb": 1
+   },
+   "specs": {
+    "height": "3–5 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −30 °C",
+    "soil": "Плодородная",
+    "season": "Цветёт в июне–июле"
+   },
+   "description": "Одна из самых зимостойких плетистых роз: зимует без снятия с опоры. Ярко-красные полумахровые цветки покрывают арку целиком.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 16,
+   "sort": 15
+  },
+  {
+   "category_id": 4,
+   "slug": "roza-vesterland",
+   "name": "Роза парковая «Вестерланд»",
+   "latin": "Rosa 'Westerland'",
+   "variants": [
+    {
+     "label": "C3, 2 года",
+     "price": 890
+    }
+   ],
+   "price": 890,
+   "old_price": 0,
+   "art": {
+    "k": "rose",
+    "c": "#f08a3c"
+   },
+   "specs": {
+    "height": "1,5–2 м",
+    "light": [
+     "sun",
+     "part"
+    ],
+    "frost": "до −30 °C",
+    "soil": "Плодородная",
+    "season": "Цветёт волнами всё лето"
+   },
+   "description": "Абрикосово-оранжевые душистые цветки на мощном кусте. Хорошо смотрится одна на газоне или у входа в дом.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 17,
+   "sort": 16
+  },
+  {
+   "category_id": 5,
+   "slug": "gortenziya-vanilla-freyz",
+   "name": "Гортензия метельчатая «Ванилла Фрейз»",
+   "latin": "Hydrangea paniculata 'Vanille Fraise'",
+   "variants": [
+    {
+     "label": "C3, 40–50 см",
+     "price": 990
+    },
+    {
+     "label": "C5, 60–80 см",
+     "price": 1590
+    }
+   ],
+   "price": 990,
+   "old_price": 0,
+   "art": {
+    "k": "hydrangea",
+    "c": "#f3d9dc",
+    "c2": "#d9677f"
+   },
+   "specs": {
+    "height": "1,5–2 м",
+    "light": [
+     "sun",
+     "part"
+    ],
+    "frost": "до −35 °C",
+    "soil": "Кислая или нейтральная",
+    "season": "Цветёт с июля до сентября"
+   },
+   "description": "Метёлки распускаются белыми и к осени становятся клубнично-розовыми — на кусте одновременно два цвета. Цветёт в год посадки.",
+   "hit": 1,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 18,
+   "sort": 17
+  },
+  {
+   "category_id": 5,
+   "slug": "gortenziya-endless-summer",
+   "name": "Гортензия крупнолистная «Эндлесс Саммер»",
+   "latin": "Hydrangea macrophylla 'Endless Summer'",
+   "variants": [
+    {
+     "label": "C3, 30–40 см",
+     "price": 1290
+    }
+   ],
+   "price": 1290,
+   "old_price": 0,
+   "art": {
+    "k": "hydrangea",
+    "c": "#8fb3e6",
+    "c2": "#5677c6",
+    "ball": 1
+   },
+   "specs": {
+    "height": "1–1,5 м",
+    "light": [
+     "part"
+    ],
+    "frost": "до −25 °C, с укрытием",
+    "soil": "Кислая, влажная",
+    "season": "Цветёт с июня до осени"
+   },
+   "description": "Цветёт и на прошлогодних, и на новых побегах, поэтому даже после суровой зимы будут шапки. На кислой почве цветки голубые, на щелочной — розовые.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 19,
+   "sort": 18
+  },
+  {
+   "category_id": 5,
+   "slug": "spireya-goldfleym",
+   "name": "Спирея японская «Голдфлейм»",
+   "latin": "Spiraea japonica 'Goldflame'",
+   "variants": [
+    {
+     "label": "C2, 20–30 см",
+     "price": 490
+    }
+   ],
+   "price": 490,
+   "old_price": 0,
+   "art": {
+    "k": "spirea",
+    "c": "#e9a53a",
+    "c2": "#e07aa8"
+   },
+   "specs": {
+    "height": "60–80 см",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −35 °C",
+    "soil": "Любая",
+    "season": "Цветёт в июне–июле"
+   },
+   "description": "Листья весной огненно-оранжевые, летом золотистые, осенью медные, а в июне — розовые цветки-щитки. Для низких бордюров.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 20,
+   "sort": 19
+  },
+  {
+   "category_id": 5,
+   "slug": "siren-krasavica-moskvy",
+   "name": "Сирень «Красавица Москвы»",
+   "latin": "Syringa vulgaris 'Krasavitsa Moskvy'",
+   "variants": [
+    {
+     "label": "C3, 50–60 см",
+     "price": 1190
+    }
+   ],
+   "price": 1190,
+   "old_price": 1390,
+   "art": {
+    "k": "lilac",
+    "c": "#efe4f2",
+    "c2": "#c9a7d6"
+   },
+   "specs": {
+    "height": "3–4 м",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −40 °C",
+    "soil": "Плодородная, нейтральная",
+    "season": "Цветёт в мае"
+   },
+   "description": "Знаменитый сорт Колесникова: махровые жемчужно-белые цветки с розовым оттенком в бутонах и сильным ароматом.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 21,
+   "sort": 20
+  },
+  {
+   "category_id": 6,
+   "slug": "lavanda-hidkot",
+   "name": "Лаванда узколистная «Хидкот»",
+   "latin": "Lavandula angustifolia 'Hidcote'",
+   "variants": [
+    {
+     "label": "P9",
+     "price": 290
+    },
+    {
+     "label": "C2",
+     "price": 490
+    }
+   ],
+   "price": 290,
+   "old_price": 0,
+   "art": {
+    "k": "lavender",
+    "c": "#6a4fb0"
+   },
+   "specs": {
+    "height": "40–50 см",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −25 °C",
+    "soil": "Сухая, известковая",
+    "season": "Цветёт в июле–августе"
+   },
+   "description": "Компактная лаванда с тёмно-фиолетовыми колосьями и сильным ароматом. Нужно солнце и хороший дренаж — в сырой почве выпревает.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 22,
+   "sort": 21
+  },
+  {
+   "category_id": 6,
+   "slug": "hosta-frensis-uilyams",
+   "name": "Хоста «Фрэнсис Уильямс»",
+   "latin": "Hosta 'Frances Williams'",
+   "variants": [
+    {
+     "label": "P9",
+     "price": 390
+    },
+    {
+     "label": "C2",
+     "price": 690
+    }
+   ],
+   "price": 390,
+   "old_price": 0,
+   "art": {
+    "k": "hosta",
+    "c": "#5f8f8a",
+    "c2": "#cfd37a"
+   },
+   "specs": {
+    "height": "60–70 см",
+    "light": [
+     "part",
+     "shade"
+    ],
+    "frost": "до −35 °C",
+    "soil": "Влажная, плодородная",
+    "season": "Листья с мая до заморозков"
+   },
+   "description": "Крупные сизые листья с широкой золотистой каймой. Украшает тенистые углы, где другие растения не растут.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 23,
+   "sort": 22
+  },
+  {
+   "category_id": 6,
+   "slug": "pion-sara-bernar",
+   "name": "Пион молочноцветковый «Сара Бернар»",
+   "latin": "Paeonia lactiflora 'Sarah Bernhardt'",
+   "variants": [
+    {
+     "label": "Деленка 3–5 почек",
+     "price": 690
+    }
+   ],
+   "price": 690,
+   "old_price": 0,
+   "art": {
+    "k": "peony",
+    "c": "#f2a7bd"
+   },
+   "specs": {
+    "height": "90–100 см",
+    "light": [
+     "sun"
+    ],
+    "frost": "до −40 °C",
+    "soil": "Плодородный суглинок",
+    "season": "Цветёт в июне"
+   },
+   "description": "Поздний розовый пион с огромными махровыми цветками и сладким ароматом. Растёт на одном месте десятилетиями.",
+   "hit": 0,
+   "in_stock": 1,
+   "active": 1,
+   "images": [],
+   "id": 24,
+   "sort": 23
+  }
+ ],
+ "settings": {
+  "name": "Балтийский сад",
+  "tagline": "Питомник растений в Калининграде",
+  "hero_title": "Саженцы, которые приживутся в калининградском саду",
+  "hero_text": "Хвойные, плодовые, ягодные и декоративные растения в контейнерах. Выбирайте на сайте — соберём заказ к самовывозу или привезём.",
+  "phone": "+7 (900) 000-00-00",
+  "email": "",
+  "notify_email": "",
+  "address": "Калининград, адрес питомника",
+  "hours": "Ежедневно с 9:00 до 20:00",
+  "map_url": "",
+  "telegram": "",
+  "whatsapp": "",
+  "pickup_text": "Заберите заказ в питомнике в удобное время: мы позвоним, когда всё будет собрано.",
+  "delivery_text": "Привезём по Калининграду и области. Стоимость зависит от адреса и объёма заказа — назовём её при звонке."
+ }
+}
